@@ -45,4 +45,14 @@ Using the p5.js editor, you can follow along with these videos:
 
 ## Reading
 
-Read chapter 1 of *Form + Code* and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.  
+Read chapter 1 of *Form + Code* and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+
+## Homework
+
+Take one of [Sol LeWitt's wall drawings](https://massmoca.org/sol-lewitt/) and attempt to recreate it in the p5.js web editor. If you are feeling constrained by the drawing tools we talked about in class, take a look at the [p5.js reference](https://p5js.org/reference/) for more resources. 
+
+I'll be creating a Canvas assignment, and you can paste your code directly into the assignment when you're done. 
+
+* Use comments and whitespace if it starts to get big and overwhelming!
+* Bonus points if you add a feature we haven't talked about yet, like `mouseX` and `mouseY`
+
