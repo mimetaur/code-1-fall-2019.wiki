@@ -12,6 +12,7 @@ This course is an introduction to programming, the historical and cultural conte
 
 Syllabus is [here](https://github.com/mimetaur/code-1-fall-2019/raw/master/syllabus/PUDT_2110_D_KOCH_F19.pdf)
 
+We will be reading from [this book](http://www.formandcode.com) and the individual chapters can be [downloaded from our class GitHub](https://github.com/mimetaur/code-1-fall-2019/tree/master/readings)
 --------
 
 This wiki will contain week by week info on the course including an overview of content covered and homework assignments.
