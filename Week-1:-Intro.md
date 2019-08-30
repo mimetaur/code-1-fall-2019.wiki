@@ -12,7 +12,8 @@
 * System variables - `mouseX`, `mouseY`, `width`, `height`
 * Using `setup()` and `draw()`
 * Using `//` for code comments
-* Simple math operators - `+`, `-`, `*`, `/`
+* Instruction-based art: see Sol LeWitt, Yoko Ono, La Monte Young
+* Create your own Sol LeWitt wall drawing
 
 ## Review
 
