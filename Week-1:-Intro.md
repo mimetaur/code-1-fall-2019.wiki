@@ -33,8 +33,13 @@ Using the p5.js editor, you can follow along with these videos:
 - https://youtu.be/RnS0YNuLfQQ
 
 ## Resources
+
+### p5.js examples
 * [Official examples from p5.js](https://p5js.org/examples/)
 * [Some very cool examples from the book *Generative Design*](http://www.generative-gestaltung.de/2/)
+
+### instruction-based art
+* [Sol LeWitt's wall drawings at Mass MoCA](https://massmoca.org/sol-lewitt/)
 
 ## Reading
 
