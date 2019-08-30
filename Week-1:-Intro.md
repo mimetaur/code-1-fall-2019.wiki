@@ -44,7 +44,9 @@ If you're feeling a little lost about these intro topics, or missed the first cl
 
 ## Reading
 
-Read chapter 1 of *Form + Code* and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+Read section 1 of *Form + Code* and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+
+All of the readings are available [here](https://github.com/mimetaur/code-1-fall-2019/tree/master/readings).
 
 ## Homework
 
