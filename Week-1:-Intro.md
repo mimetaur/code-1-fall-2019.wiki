@@ -31,9 +31,7 @@ Using the p5.js editor, you can follow along with these videos:
 - https://youtu.be/xJcrPJuem5Q
 - https://youtu.be/RnS0YNuLfQQ
 
-## Resources 
-
-* [Some excellent long form reading on the question of what is code exactly](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
+## Resources
 * [Official examples from p5.js](https://p5js.org/examples/)
 * [Some very cool examples from the book *Generative Design*](http://www.generative-gestaltung.de/2/)
 
