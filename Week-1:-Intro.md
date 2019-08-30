@@ -40,6 +40,8 @@ Using the p5.js editor, you can follow along with these videos:
 
 ### instruction-based art
 * [Sol LeWitt's wall drawings at Mass MoCA](https://massmoca.org/sol-lewitt/)
+* [Yoko Ono's *22 Instructions for Paintings*](https://www.moma.org/magazine/articles/61)
+* [La Monte Young's *Compositions 1960*](https://en.wikipedia.org/wiki/Compositions_1960)
 
 ## Reading
 
