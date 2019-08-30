@@ -22,9 +22,7 @@ The updated syllabus is online [here](https://github.com/mimetaur/code-1-fall-20
 
 If you don't remember what the functions and commands above are or how to use them, look for them on the [P5.js reference](https://p5js.org/reference/) page.
 
-If you're feeling a little lost about these intro topics, or missed the first class, these videos will get you up to speed. 
-
-Using the p5.js editor, you can follow along with these videos:
+If you're feeling a little lost about these intro topics, or missed the first class, these videos will get you up to speed (you can follow along using the p5.js web editor):
 - https://youtu.be/yPWkPOfnGsw
 - https://youtu.be/MXs1cOlidWs
 - https://youtu.be/c3TeLi6Ns1E
