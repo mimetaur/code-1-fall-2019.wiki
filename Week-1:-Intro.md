@@ -1,0 +1,41 @@
+## Topics:
+
+
+* Class intro, including syllabus and expectations.
+* What is code, what is programming, and what is creative coding? 
+* What is [Processing](http://processing.org) and P5.js?
+* The [p5.js web editor](https://editor.p5js.org)
+
+* What the Canvas is, and how x and y coordinates work
+* Simple drawing functions that take coordinates and dimensions as arguments - `rect()`, `ellipse()`, `line()`, `triangle()`
+* Functions that take colors as arguments - `fill()`, `stroke()`, `background()`
+* System variables - `mouseX`, `mouseY`, `width`, `height`
+* Using `setup()` and `draw()`
+* Using `//` for code comments
+* Simple math operators - `+`, `-`, `*`, `/`
+
+## Review
+
+The updated syllabus is online [here](https://github.com/mimetaur/code-1-fall-2019/raw/master/syllabus/PUDT_2110_D_KOCH_F19.pdf) - please make sure you review it thoroughly, especially if you missed the first class.
+
+If you don't remember what the functions and commands above are or how to use them, look for them on the [P5.js reference](https://p5js.org/reference/) page.
+
+If you're feeling a little lost about these intro topics, or missed the first class, these videos will get you up to speed. 
+
+Using the p5.js editor, you can follow along with these videos:
+- https://youtu.be/yPWkPOfnGsw
+- https://youtu.be/MXs1cOlidWs
+- https://youtu.be/c3TeLi6Ns1E
+- https://youtu.be/riiJTF5-N7c
+- https://youtu.be/LuGsp5KeJMM
+- https://youtu.be/xJcrPJuem5Q
+- https://youtu.be/RnS0YNuLfQQ
+
+## Resources 
+
+* [Some excellent long form reading on the question of what is code exactly](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
+* [Examples in p5.js](https://p5js.org/examples/)
+
+## Reading
+
+Read chapter 1 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.  
