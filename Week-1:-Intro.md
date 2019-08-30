@@ -34,8 +34,9 @@ Using the p5.js editor, you can follow along with these videos:
 ## Resources 
 
 * [Some excellent long form reading on the question of what is code exactly](https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/)
-* [Examples in p5.js](https://p5js.org/examples/)
+* [Official examples from p5.js](https://p5js.org/examples/)
+* [Some very cool examples from the book *Generative Design*](http://www.generative-gestaltung.de/2/)
 
 ## Reading
 
-Read chapter 1 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.  
+Read chapter 1 of *Form + Code* and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.  
