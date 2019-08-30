@@ -2,7 +2,8 @@
 
 
 * Class intro, including syllabus and expectations.
-* What is code, what is programming, and what is creative coding? 
+* What is code, what is programming?
+* Creative coding: coding for creative expression. See examples like [these](http://www.generative-gestaltung.de/2/) or [this](http://reas.com/still_life_ist/) or even [this](https://vincenthouze.com/portfolio/creatures-installation/)
 * What is [Processing](http://processing.org) and P5.js?
 * The [p5.js web editor](https://editor.p5js.org)
 
@@ -55,4 +56,3 @@ I'll be creating a Canvas assignment, and you can paste your code directly into 
 
 * Use comments and whitespace if it starts to get big and overwhelming!
 * Bonus points if you add a feature we haven't talked about yet, like `mouseX` and `mouseY`
-
