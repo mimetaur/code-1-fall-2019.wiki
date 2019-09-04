@@ -9,6 +9,7 @@
 * Built-in variables versus variables YOU make
 * Adding (`+`), subtracting (`-`), multiplying (`*`), and dividing (`/`)
 * Using `print(myVariableName)` to see your results
+* Why variables are better than "magic numbers"
 
 ### Math
 * Making random numbers with `random()`, `random(max)`, and `random(min, max)`
@@ -39,7 +40,7 @@ All of the readings are available [here](https://github.com/mimetaur/code-1-fall
 ## Homework
 
 Use your week 1 homework (or another Sol LeWitt wall drawing if you want to throw it out and start again!) and:
-1. Use variables instead of "magic numbers" in your code.
+1. Use variables instead of "[magic numbers](https://en.wikipedia.org/wiki/Magic_number_(programming))" in your code.
 2. Make some element animate when you move the mouse. (It's okay if it just falls off the screen, we don't know the techniques for bouncing and boundaries yet)
 
 You can paste your code directly into the Canvas assignment when you're done. 
