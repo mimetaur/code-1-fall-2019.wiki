@@ -19,9 +19,12 @@
 * We can use our new techniques (variables and math) to make things move!
 * Notice however that setting values directly with `random()` over and over in the draw loop is not aesthetically appealing.
 
-## In-class exercise
+### In-class exercise
 * Draw five shapes, each made of a random color.
 * Make each one of those five shapes move with addition or subtraction.
+
+### Bonus content (if there's time)
+* Working locally on your own computer with VS Code, Brackets, Sublime Text or others. (See [get started](https://p5js.org/get-started/))
 
 ## Resources
 * [Animation using p5.js on CourseScript](http://coursescript.com/notes/interactivecomputing/animation/)
@@ -40,6 +43,3 @@ Use your week 1 homework (or another Sol LeWitt wall drawing if you want to thro
 2. Make some element animate when you move the mouse. (It's okay if it just falls off the screen, we don't know the techniques for bouncing and boundaries yet)
 
 You can paste your code directly into the Canvas assignment when you're done. 
-
-## Bonus content (if there's time)
-* Working locally on your own computer with VS Code, Brackets, Sublime Text or others. (See [get started](https://p5js.org/get-started/))
