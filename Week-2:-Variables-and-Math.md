@@ -61,7 +61,7 @@ Once you've read through that code, create your own interactive scene. Like the 
 
 * draw a scene with Processing's drawing functions _(the example uses ellipses, arcs, lines and more)_
 * store data pertinent to your drawing functions in named variables _(the example uses variables like `faceX` and `faceY` to store x and y coordinates)_
-* change the value of variables based on mouse or other input _(the example uses a variable called `mouseIsPressed` to change some variables used for drawing size and color, and you've already learned about mouseX and mouseY)_
+* change the value of variables based on mouse or other input _(the example uses a variable called `mouseIsPressed` to change some variables used for drawing size and color, and you've already learned about `mouseX` and `mouseY`)_
 
 The scene doesn't strictly need to be obviously representational like the example, but it shouldn't look just random. Keep going with some algorithmic art references as a starting point. Check out artist [Vera Molnar](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r) for some new ideas. Otherwise, think about doing a character, a landscape, a still life, or something abstract.
 
