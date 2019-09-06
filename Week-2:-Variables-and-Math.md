@@ -1,5 +1,6 @@
 ## Topics
 
+### Intro
 * Questions from last week?
 * Reading and homework from last week: notice how we followed the *letter* of the Sol LeWitt wall drawings but not the *spirit* - we'll work on _procedural literacy_
 
