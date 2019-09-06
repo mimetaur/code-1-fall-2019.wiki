@@ -65,7 +65,7 @@ Once you've read through that code, create your own interactive scene. Like the 
 
 The scene doesn't strictly need to be obviously representational like the example, but it shouldn't look just random. Keep going with some algorithmic art references as a starting point. Check out artist [Vera Molnar](https://en.wikipedia.org/wiki/Vera_Moln%C3%A1r) for some new ideas. Otherwise, think about doing a character, a landscape, a still life, or something abstract.
 
-Use either Processing or P5.js again and paste your code directly into Canvas again.
+Paste your code directly into Canvas assignment #2.
 
 ------
 
@@ -76,10 +76,3 @@ Some Vera Molnar works from this tweet by Zach Lieberman: [https://twitter.com/z
 ![](https://github.com/whoisbma/Code_1_FA19/blob/master/assets/w2/vm2.jpeg?raw=true)
 
 ![](https://github.com/whoisbma/Code_1_FA19/blob/master/assets/w2/vm3.jpeg?raw=true)
-
-#### old
-Use your week 1 homework (or another Sol LeWitt wall drawing if you want to throw it out and start again!) and:
-1. Use variables instead of "[magic numbers](https://en.wikipedia.org/wiki/Magic_number_(programming))" in your code.
-2. Make some element animate when you move the mouse. (It's okay if it just falls off the screen, we don't know the techniques for bouncing and boundaries yet)
-
-You can paste your code directly into the Canvas assignment when you're done. 
