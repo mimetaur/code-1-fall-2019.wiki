@@ -14,7 +14,7 @@ Just as creating variables can help prevent us from needing to hard-code values 
 
 Functions have three important features:
 1. a name
-2. a set of arguments (optional)
+2. a set of arguments (you will also see these called parameters) (optional)
 3. a return value (optional)
 
 ```
@@ -50,9 +50,16 @@ function addTwoNumbers(n1, n2) {
 }
 ```
 
-This function has two arguments and it returns their sum. Call `addToNumbers(1,2)` and you will get the result `3`.
+This function has two arguments and it returns their sum. Call `addTwoNumbers(1,2)` and you will get the result `3`.
 
-## Examples
+```
+function addTwoNumbers(numberOne=100,numberTwo=200) {
+  return numberOne + numberTwo;
+}
+```
+This function uses default parameters, so that your function has a *default behavior*
+If you call `addTwoNumbers()` you'll get the result `300`.
+If you call `addTwoNumbers(1)` you'll get the result `201`.
 
 ## Reading
 
@@ -62,6 +69,8 @@ All of the readings are available [here](https://github.com/mimetaur/code-1-fall
 
 ## Homework
 Take your Week 2 homework and use functions to _encapsulate_ code and reuse it more easily.
+
+Take a look at [this example code](https://github.com/mimetaur/code-1-fall-2019/blob/master/week03/week03_functions.js) when creating your sketch. You'll see how I took the Week 2 example code, and moved it into functions. This was easy because we already had comments letting us know what code what drawing what shapes!
 
 An example drawing function:
 ```
