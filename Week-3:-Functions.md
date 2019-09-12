@@ -1,5 +1,4 @@
-## Topics:
-
+## Topics
 * What is a function? Why use them?
 * Built in P5.js functions vs. user-defined functions
 * Arguments and parameters
@@ -14,7 +13,7 @@ Just as creating variables can help prevent us from needing to hard-code values 
 
 Functions have three important features:
 1. a name
-2. a set of arguments (you will also see these called parameters) (optional)
+2. a set of arguments (related: parameters) (optional)
 3. a return value (optional)
 
 ```

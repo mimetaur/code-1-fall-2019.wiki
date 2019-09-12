@@ -1,6 +1,4 @@
-## Topics:
-
-
+## Topics
 * Class intro, including syllabus and expectations.
 * What is code, what is programming?
 * Creative coding: coding for creative expression. See examples like [these](http://www.generative-gestaltung.de/2/) or [this](http://reas.com/still_life_ist/) or even [this](https://vincenthouze.com/portfolio/creatures-installation/)
@@ -50,9 +48,9 @@ All of the readings are available [here](https://github.com/mimetaur/code-1-fall
 
 ## Homework
 
-Take one of [Sol LeWitt's wall drawings](https://massmoca.org/sol-lewitt/) and attempt to recreate it in the p5.js web editor. If you are feeling constrained by the drawing tools we talked about in class, take a look at the [p5.js reference](https://p5js.org/reference/) for more resources. 
+Take one of [Sol LeWitt's wall drawings](https://massmoca.org/sol-lewitt/) and attempt to recreate it in the p5.js web editor. If you are feeling constrained by the drawing tools we talked about in class, take a look at the [p5.js reference](https://p5js.org/reference/) for more resources.
 
-I'll be creating a Canvas assignment, and you can paste your code directly into the assignment when you're done. 
+I'll be creating a Canvas assignment, and you can paste your code directly into the assignment when you're done.
 
 * Use comments and whitespace if it starts to get big and overwhelming!
 * Bonus points if you add a feature we haven't talked about yet, like `mouseX` and `mouseY`
