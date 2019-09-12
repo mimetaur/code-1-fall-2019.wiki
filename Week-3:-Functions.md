@@ -41,7 +41,7 @@ function printSomeNums(a, b, c) {
 This function takes three arguments. It doesn't make any assumptions about what those arguments are, because JavaScript is *loosely typed* meaning it does not require variables to be an integer, float, string, etc - they can be anything and JavaScript will work with it the best it can.
 
 1. Call `printSomeNums(1,2,3)` and the result is: `1 2 3`.
-2. Call `printSomeNums(0.5,1.25,0.25)` and the result is `0.5 1.25 0.25`
+2. Call `printSomeNums(0.5,1.25,0.25)` and the result is `0.5 1.25 0.25`.
 3. You could even call `printSomeNums("hello", "every", "one");` and p5 would print `Hello every one`. Because printSomeNums is just a name you are using to describe the functions, it doesn't guarantee numbers!
 
 ```
