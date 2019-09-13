@@ -5,7 +5,9 @@
 * Return values
 * Function scope
 * Function overloading
-* dist()
+* Break
+* Sidebar: Creative Coding and Code 1. Coding fundamentals vs creative coding techniques vs high-level concepts.
+* in-class work on Week 3 Assignment, 1-on-1 help.
 
 ## Review
 
