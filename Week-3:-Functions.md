@@ -10,6 +10,11 @@
 * Sidebar: Creative Coding contexts
 * in-class work on Week 3 Assignment, 1-on-1 help.
 
+## Resources
+* [The Coding Train: Basics](https://thecodingtrain.com/Tutorials/5-functions/5.1-basics.html)
+* [The Coding Train: Parameters and Arguments](https://thecodingtrain.com/Tutorials/5-functions/5.2-parameters-arguments.html)
+* [The Coding Train: Functions and Return](https://thecodingtrain.com/Tutorials/5-functions/5.3-return.html)
+
 ## Review
 
 Just as creating variables can help prevent us from needing to hard-code values all over our application, writing functions can also help us avoid repeating writing the same code, by _encapsulating_ a piece of code that we want to re-use.
