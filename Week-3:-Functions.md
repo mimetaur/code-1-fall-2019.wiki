@@ -1,4 +1,5 @@
 ## Topics
+* Review: P5js and JavaScript so far
 * What is a function? Why use them?
 * Built in P5.js functions vs. user-defined functions
 * Arguments and parameters
@@ -6,7 +7,7 @@
 * Function scope
 * Function overloading
 * Break
-* Sidebar: Creative Coding and Code 1. Coding fundamentals vs creative coding techniques vs high-level concepts.
+* Sidebar: Creative Coding contexts
 * in-class work on Week 3 Assignment, 1-on-1 help.
 
 ## Review
