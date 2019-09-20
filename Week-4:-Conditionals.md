@@ -2,7 +2,7 @@
 
 #### Review: Functions
 * Brief whiteboard review of functions
-* In-class exercise: bring up [this code](https://github.com/mimetaur/code-1-fall-2019/blob/master/week04/in-class-exercises/circles_function.js) in the p5.js web editor and add the necessary lines of code to get it to work.
+* **In-class exercise:** bring up [this code](https://github.com/mimetaur/code-1-fall-2019/blob/master/week04/in-class-exercises/circles_function.js) in the p5.js web editor and add the necessary lines of code to get it to work.
 
 #### Conditionals
 * Conditional expressions with [if statements](https://p5js.org/examples/control-conditionals-1.html)
