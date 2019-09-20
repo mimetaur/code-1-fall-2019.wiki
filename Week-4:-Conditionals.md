@@ -43,7 +43,6 @@ Note - `if (isRaining)` is the same as `if (isRaining == true)` and `if (!isRain
 
 Dan Shiffman videos on conditionals and booleans. **Please review if you're feeling unsure about the key material.**
 
-P5.js:
 * Introduction to Conditional Statements - [https://youtu.be/1Osb_iGDdjk](https://youtu.be/1Osb_iGDdjk)
 * The Bouncing Ball - [https://youtu.be/LO3Awjn_gyU](https://youtu.be/LO3Awjn_gyU)
 * Else and Else if, AND and OR - [https://youtu.be/r2S7j54I68c](https://youtu.be/r2S7j54I68c)
