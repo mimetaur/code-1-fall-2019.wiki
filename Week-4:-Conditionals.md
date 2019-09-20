@@ -2,7 +2,7 @@
 * Review: Functions
 * Conditional expressions with [if statements](https://p5js.org/examples/control-conditionals-1.html)
 * Advanced conditional expressions with [if...else](https://p5js.org/examples/control-conditionals-2.html)
-* [comparisons: logical and relational operators](https://p5js.org/examples/control-logical-operators.html)
+* Comparsions using [logical and relational operators](https://p5js.org/examples/control-logical-operators.html)
 * Canvas [translation](https://p5js.org/reference/#/p5/translate), [rotation](https://p5js.org/reference/#/p5/rotate), [scaling](https://p5js.org/reference/#/p5/scale), [push](https://p5js.org/reference/#/p5/push) and [pop](https://p5js.org/reference/#/p5/pop)
 
 ## Review
