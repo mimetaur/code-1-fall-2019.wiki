@@ -43,8 +43,8 @@ Note - `if (isRaining)` is the same as `if (isRaining == true)` and `if (!isRain
 * `translate(x, y)` moves the whole coordinate system. x, y becomes the new 0, 0.
 * `scale(n)` scales up/down the coordinate system. 1 is default.
 * `rotate(t)` rotates the coordinate system around its origin (0,0). it takes an angle value in radians (PI based), which can be converted from degrees with `radians()`
-* `push()` - telling computer to remember the current coordinate translation.
-* `pop()` - restores the last remembered coordinate translation (every `push()` needs a corresponding `pop()` and you can 'nest' pushes and pops inside one another)
+* `applyMatrix()` - telling computer to remember the current coordinate translation.
+* `resetMatrix()` - restores the last remembered coordinate translation (every `applyMatrix()` needs a corresponding `resetMatrix()` and you can 'nest' applies and resets inside one another)
 
 
 ## Reference
@@ -66,4 +66,4 @@ Read chapter 4 of FORM + CODE and post a short (~100 word) reading response to t
 1. You will be handing in three sketches this week. Create each one as a [Gist](https://gist.github.com) on GitHub (you will need to create a free account) and send me three links.
 2. For your first sketch, use the [bouncing ball](https://github.com/mimetaur/code-1-fall-2019/blob/master/week04/examples/bouncing_ball.js) sketch example as a starting point to draw an image in p5 by removing the `background()` call from line 13. Your sketch should include color and a pattern more complex than a simple line or + shape, by using `if` statements to make the ball (or you can make it a rectangle) to make it change directions by changing the speed.
 3. I adapted [this](https://massmoca.org/event/walldrawing160/) wall drawing of Sol LeWitt's to p5 [here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week04/assignments/wall_drawing_160.js). Take this sketch, and instead of using the coordinates 70 and 330, use `rotate()`.
-4. Take the above sketch and put the drawing code for the X in a function called like so: `drawX(x,y,size)`. Implement the function so that it uses `translate()` and `scale()` to set the location and size. Use `push()` and `pop()`. In your sketch, call the function at least twice with different sizes and locations.
+4. Take the above sketch and put the drawing code for the X in a function called like so: `drawX(x,y,size)`. Implement the function so that it uses `translate()` and `scale()` to set the location and size. Use `applyMatrix()` and `resetMatrix()`. In your sketch, call the function at least twice with different sizes and locations.
