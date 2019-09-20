@@ -41,7 +41,7 @@ Note - `if (isRaining)` is the same as `if (isRaining == true)` and `if (!isRain
 
 ## Reference
 
-Dan Shiffman videos on conditionals and booleans, there are more in P5.js but it's the same idea. Please review if you're feeling unsure about the key material.
+Dan Shiffman videos on conditionals and booleans. **Please review if you're feeling unsure about the key material.**
 
 P5.js:
 * Introduction to Conditional Statements - [https://youtu.be/1Osb_iGDdjk](https://youtu.be/1Osb_iGDdjk)
