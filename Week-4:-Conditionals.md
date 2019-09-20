@@ -8,6 +8,7 @@
 * Conditional expressions with [if statements](https://p5js.org/examples/control-conditionals-1.html)
 * Advanced conditional expressions with [if...else](https://p5js.org/examples/control-conditionals-2.html)
 * Comparsions using [logical and relational operators](https://p5js.org/examples/control-logical-operators.html)
+* Example: a [bouncing ball](https://github.com/mimetaur/code-1-fall-2019/blob/master/week04/examples/bouncing_ball.js).
 
 #### Coordinate Systems
 * Canvas [translation](https://p5js.org/reference/#/p5/translate), [rotation](https://p5js.org/reference/#/p5/rotate), [scaling](https://p5js.org/reference/#/p5/scale), [push](https://p5js.org/reference/#/p5/push) and [pop](https://p5js.org/reference/#/p5/pop)
@@ -62,4 +63,7 @@ Dan Shiffman videos on conditionals and booleans. **Please review if you're feel
 Read chapter 4 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
 
 ## Homework
-tbd
+1. You will be handing in three sketches this week. Create each one as a [Gist](https://gist.github.com) on GitHub (you will need to create a free account) and send me three links.
+2. For your first sketch, use the [bouncing ball](https://github.com/mimetaur/code-1-fall-2019/blob/master/week04/examples/bouncing_ball.js) sketch example as a starting point to draw an image in p5 by removing the `background()` call from line 13. Your sketch should include color and a pattern more complex than a simple line or + shape, by using `if` statements to make the ball (or you can make it a rectangle) to make it change directions by changing the speed.
+3. I adapted [this](https://massmoca.org/event/walldrawing160/) wall drawing of Sol LeWitt's to p5 [here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week04/assignments/wall_drawing_160.js). Take this sketch, and instead of using the coordinates 70 and 330, use `rotate()`.
+4. Take the above sketch and put the drawing code for the X in a function called like so: `drawX(x,y,size)`. Implement the function so that it uses `translate()` and `scale()` to set the location and size. Use `push()` and `pop()`. In your sketch, call the function at least twice with different sizes and locations.
