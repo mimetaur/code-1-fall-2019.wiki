@@ -1,8 +1,15 @@
 ## Topics
-* Review: Functions
+
+#### Review: Functions
+* Brief whiteboard review of functions
+* In-class exercise: bring up [this code](https://github.com/mimetaur/code-1-fall-2019/blob/master/week04/in-class-exercises/circles_function.js) in the p5.js web editor and add the necessary lines of code to get it to work.
+
+#### Conditionals
 * Conditional expressions with [if statements](https://p5js.org/examples/control-conditionals-1.html)
 * Advanced conditional expressions with [if...else](https://p5js.org/examples/control-conditionals-2.html)
 * Comparsions using [logical and relational operators](https://p5js.org/examples/control-logical-operators.html)
+
+#### Coordinate Systems
 * Canvas [translation](https://p5js.org/reference/#/p5/translate), [rotation](https://p5js.org/reference/#/p5/rotate), [scaling](https://p5js.org/reference/#/p5/scale), [push](https://p5js.org/reference/#/p5/push) and [pop](https://p5js.org/reference/#/p5/pop)
 
 ## Review
