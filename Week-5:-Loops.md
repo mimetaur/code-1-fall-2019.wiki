@@ -7,7 +7,7 @@
 
 
 ## Review
-* Functions
+* Functions (see our in class review of functions [here](https://github.com/mimetaur/code-1-fall-2019/tree/master/week05/review)
 * Conditionals with `if` and `else`, and (`&&`) and or (`||`)
 * Coordinate transforms with `applyMatrix()`, `resetMatrix()`, `translate()`,`rotate()`,`scale()`
 
