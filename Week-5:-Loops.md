@@ -2,8 +2,8 @@
 * NO CLASS next Friday (October 4th)
 * I'm working on catching up with grading, but expect grades and comments on your homework by next week. (Be sure and check back on the comments, it will help you see what to change moving forward.)
 * Some syllabus changes to Code 1 (all sections):
-    * The final exam is NO LONGER an exit exam; you can fail the exam but pass the class.
-    * The midterm project (due first week of November) will be worth more, but the final exam will be worth less.
+    * The final exam is NO LONGER an exit exam; you can fail the exam but still pass the class.
+    * The midterm project (due first week of November) will be worth a little more to your overall grade, but the final exam will be worth a little less.
 
 
 ## Review
@@ -18,8 +18,8 @@
 * [While loops](https://learntocodetogether.com/greeting-javascript-while-do-while-loops/) (and how you probably shouldn't use them)
 * Using `map()` and `random()` with loops
 * Nesting loops for 2 and 3 dimensional drawing
-* Keyboard input with [the `keyIsPressed` boolean variable](https://p5js.org/reference/#/p5/keyIsPressed) bool
-* Keyboard input with [`keyPressed()` function](https://p5js.org/reference/#/p5/keyPressed) event
+* Keyboard input with the [`keyIsPressed` boolean variable](https://p5js.org/reference/#/p5/keyIsPressed)
+* Keyboard input with the [`keyPressed()` function](https://p5js.org/reference/#/p5/keyPressed)
 * ASCII, [`key`](https://processing.org/reference/key.html) and [`keyCode`](https://processing.org/reference/keyCode.html)
 
 ## Review
@@ -94,7 +94,8 @@ for (int i = 0; i < 10; i++) {
 See the reference list for a review of sine and cosine, more very important concepts.
 
 ## Reference
-Interaction tutorial for P5.js, including mouse and key events - [https://p5js.org/learn/interactivity.html](https://p5js.org/learn/interactivity.html)
+* [Iteration (aka: loops) in P5.js](https://p5js.org/examples/control-iteration.html)
+* [Interaction tutorial for P5.js](https://p5js.org/learn/interactivity.html) (including mouse and key events)
 
 Related videos by Daniel Shiffman:
 * [While and for loops](https://youtu.be/cnRD9o6odjk)
