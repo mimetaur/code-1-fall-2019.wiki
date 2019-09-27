@@ -22,7 +22,7 @@
 * Keyboard input with the [`keyPressed()` function](https://p5js.org/reference/#/p5/keyPressed)
 * ASCII, [`key`](https://processing.org/reference/key.html) and [`keyCode`](https://processing.org/reference/keyCode.html)
 
-## Review
+## Review: Loops
 
 Loops are similar to if statements in that they contain an expression that will resolve to true or false. For example,
 
