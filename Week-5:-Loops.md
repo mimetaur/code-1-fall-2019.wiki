@@ -142,3 +142,12 @@ The functions to be used are `applyMatrix()`, `resetMatrix()`, `rotate()`, and `
 **Requirements:** The result should look like the below image. (If you can't get the numbers exactly right, don't worry about it!)
 
 ![hw 4 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_04_requirements.png)
+
+### Homework Sketch #5: Drawing a grid
+[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_05.js)
+
+**Assignment:** The function definition for `drawGrid()` exists but there's nothing in it! Add two `for` loops, one nested inside the other, to create the grid.
+
+**Requirements:** The result should look like the below image. (if you can't get the numbers exactly right, don't worry about it!)
+
+![hw 5 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_05_requirements.png)
