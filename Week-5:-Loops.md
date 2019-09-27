@@ -136,25 +136,7 @@ The functions to be used are `applyMatrix()`, `resetMatrix()`, `rotate()`, and `
 
 ![requirements image](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_03_requirements.png)
 
-### Homework Sketch #4: Drawing with a Loop
-[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_04.js)
-
-**Assignment:** The function definition for `drawSquares()` is missing. Write a function definition that uses a `for` loop to draw squares on the screen using the `rect()` function. Notice that there is an argument called `numSquares`.
-
-**Requirements:** The result should look like the below image. (If you can't get the numbers exactly right, don't worry about it!)
-
-![hw 4 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_04_requirements.png)
-
-### Homework Sketch #5: Drawing a grid
-[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_05.js)
-
-**Assignment:** The function definition for `drawGrid()` exists but there's nothing in it! Add two `for` loops, one nested inside the other, to create the grid.
-
-**Requirements:** The result should look like the below image. (if you can't get the numbers exactly right, don't worry about it!)
-
-![hw 5 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_05_requirements.png)
-
-### Homework Sketch #6: Handling user input
+### Homework Sketch #4: Handling user input
 [Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_06.js)
 
 **Assignment:** If you run this code, it won't do anything. You need to make the player move by replacing the comments on lines 22, 24, 28, and 30 with actual code. Also, right now you can move the player off the screen. Add if statements to block the player from moving off the screen, or cause them to wrap around to the other side, pac mac style.
