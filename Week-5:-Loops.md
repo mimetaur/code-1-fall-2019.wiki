@@ -137,3 +137,12 @@ The functions to be used are `applyMatrix()`, `resetMatrix()`, `rotate()`, and `
 **Requirements:** The result should look like the below image. (If you can't get the numbers exactly right, don't worry about it!)
 
 ![requirements image](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_03_requirements.png)
+
+### Homework Sketch #4: Drawing with a Loop
+[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_04.js)
+
+**Assignment:** The function definition for `drawSquares()` is missing. Write a function definition that uses a `for` loop to draw squares on the screen using the `rect()` function. Notice that there is an argument called `numSquares`.
+
+**Requirements:** The result should look like the below image. (If you casn't get the numbers exactly right, don't worry about it!)
+
+![hw 4 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_04_requirements.png)
