@@ -111,4 +111,16 @@ Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to t
 
 ## Homework
 
-TBD
+The homework this week is a series of short sketches. Save each one as a [Gist](https://gist.github.com) on GitHub and paste a link to each one in your Canvas assignment.
+
+1. [Homework sketch #1: Review of Functions](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_01.js)
+
+**Assignment:** There are two functions specified in the sketch's `draw()` function, `drawRedCircle()`, and `drawBlueCircle()` that currently cause errors because they are not defined. Write the function definitions.
+
+**Requirements:** The sketch should draw a blue circle, 100 pixels in diameter, at the center of the screen. If you press the mouse, it should turn red.
+
+2. [Homework sketch #2: Review of Conditionals](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_02.js)
+
+**Assignment:** On line 12, there is the code `let clickedInsideButton = true;` Everything after the assignment operator (the `=` or equals sign) needs to be replaced with a combination of variables like `mouseX`, `mouseY`, and `mouseIsPressed`, as well as the and (`&&`) or or (`||`) operators.
+
+**Requirements:** The button should be green `(100,200,0)` unless the user presses the mouse inside the the button, and then it should be orange `(200,100,0)`
