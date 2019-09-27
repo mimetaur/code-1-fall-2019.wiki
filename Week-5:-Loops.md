@@ -1,3 +1,11 @@
+## Intro / Logistics
+* NO CLASS next Friday (October 4th)
+* I'm working on catching up with grading, but expect grades and comments on your homework by next week. (Be sure and check back on the comments, it will help you see what to change moving forward.)
+* Some syllabus changes to Code 1 (all sections):
+    * The final exam is NO LONGER an exit exam; you can fail the exam but pass the class.
+    * The midterm project (due first week of November) will be worth more, but the final exam will be worth less.
+
+
 ## Review
 * Functions
 * Conditionals with `if` and `else`, and (`&&`) and or (`||`)
