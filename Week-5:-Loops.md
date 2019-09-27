@@ -101,10 +101,6 @@ Related videos by Daniel Shiffman:
 * [While and for loops](https://youtu.be/cnRD9o6odjk)
 * [Nested loops](https://youtu.be/1c1_TMdf8b8)
 
-# Examples
-
-TBD
-
 ## Reading
 
 Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas.
