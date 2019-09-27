@@ -103,11 +103,13 @@ Related videos by Daniel Shiffman:
 
 ## Reading
 
-Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas.
+Read chapter 4 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas.
 
 ## Homework
 
 The homework this week is a series of 6 short sketches. Save each one as a [Gist](https://gist.github.com) on GitHub and paste a link in your Canvas assignment. You can paste them all into one Gist (give them a `.js` extension) or put them in individual Gists.
+
+If **you are not caught up with reading**, be sure and do that this week. There are discussion posts for Chapters [one](https://canvas.newschool.edu/courses/1460205/discussion_topics/5439816), [two](https://canvas.newschool.edu/courses/1460205/discussion_topics/5450315), [three](https://canvas.newschool.edu/courses/1460205/discussion_topics/5460352), and [four](https://canvas.newschool.edu/courses/1460205/discussion_topics/5481675) in Canvas.
 
 ### Homework Sketch #1: Function Review
 [Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_01.js)
