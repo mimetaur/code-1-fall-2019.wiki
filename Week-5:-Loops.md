@@ -126,3 +126,14 @@ The homework this week is a series of short sketches. Save each one as a [Gist](
 **Assignment:** On line 12, there is the code `let clickedInsideButton = true;` Everything after the assignment operator (the `=` or equals sign) needs to be replaced with a combination of variables like `mouseX`, `mouseY`, and `mouseIsPressed`, as well as the and (`&&`) or or (`||`) operators.
 
 **Requirements:** The button should be green `(100,200,0)` unless the user presses the mouse inside the the button, and then it should be orange `(200,100,0)`
+
+### Homework Sketch #3: Matrix Math Review
+[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_03.js)
+
+**Assignment:** There are several lines of code that need to be filled in, on lines 9, 11, 12, and 17.
+
+The functions to be used are `applyMatrix()`, `resetMatrix()`, `rotate()`, and `translate()`. Each one can only be used once, but you can use them in any order.
+
+**Requirements:** The result should look like the below image. (If you can't get the numbers exactly right, don't worry about it!)
+
+![requirements image](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_03_requirements.png)
