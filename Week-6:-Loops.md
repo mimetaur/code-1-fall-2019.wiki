@@ -4,7 +4,9 @@
 ## Review
 
 ### Coordinate Systems
-* There was some confusion about `push()` and `pop()` versus `applyMatrix()` and `resetMatrix()`. (No thanks to me, because I referred to `push()` and `pop()` in a few places where I intended to use `applyMatrix()` and `resetMatrix()`!)
+* There was some confusion about `push()` and `pop()` versus `applyMatrix()` and `resetMatrix()`
+* `push()` and `pop()` do everything `applyMatrix()` and `resetMatrix()` do, but they **also** do more. You can use them to manage the state of p5.js pen functions like `fill()` and `stroke()`.
+* If you don't get it, don't worry about it! But in that case, don't use `push()` and `pop()`!
 
 ## New Topics
 * [For](https://p5js.org/examples/control-iteration.html) loops
