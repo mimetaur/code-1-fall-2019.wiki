@@ -127,3 +127,12 @@ The homework this week is a series of short sketches. Save each one as a [Gist](
 **Requirements:** The result should look (generally - don't worry if you can't get the numbers exactly right!) like the below image.
 
 ![hw 3 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week06/homework/images/homework_03_requirements.png)
+
+### Homework Sketch #4: Drawing a spiral
+[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week06/homework/homework_04.js)
+
+**Assignment:** There's no function definition for `drawSpiral()` — write one.
+
+**Requirements:** The results should be visually inspired by the below image. Any sort of spiral is acceptable.
+
+![hw 4 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week06/homework/images/homework_04_requirements.png)
