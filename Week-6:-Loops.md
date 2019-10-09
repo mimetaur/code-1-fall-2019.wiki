@@ -104,7 +104,7 @@ The homework this week is a series of short sketches. Save each one as a [Gist](
 
 **Assignment:** The function definition for `drawSquares()` is missing. Write a function definition that uses a `for` loop to draw squares on the screen using the `rect()` function. Notice that there is an argument called `numSquares`.
 
-**Requirements:** The result should look like the below image. (If you can't get the numbers exactly right, don't worry about it!)
+**Requirements:** The result should look (generally - don't worry if you can't get the numbers exactly right!) like the below image.
 
 ![hw 4 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_04_requirements.png)
 
@@ -113,6 +113,6 @@ The homework this week is a series of short sketches. Save each one as a [Gist](
 
 **Assignment:** The function definition for `drawGrid()` exists but there's nothing in it! Add two `for` loops, one nested inside the other, to create the grid.
 
-**Requirements:** The result should look like the below image. (if you can't get the numbers exactly right, don't worry about it!)
+**Requirements:** The result should look (generally - don't worry if you can't get the numbers exactly right!) like the below image.
 
 ![hw 5 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_05_requirements.png)
