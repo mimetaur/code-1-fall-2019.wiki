@@ -18,7 +18,7 @@ Read chapter 4 of FORM + CODE and post a short (~100 word) reading response to t
 
 ## Homework
 
-The homework this week is a series of 6 short sketches. Save each one as a [Gist](https://gist.github.com) on GitHub and paste a link in your Canvas assignment. You can paste them all into one Gist (give them a `.js` extension) or put them in individual Gists.
+The homework this week is a series of 4 short sketches. Save each one as a [Gist](https://gist.github.com) on GitHub and paste a link in your Canvas assignment. You can paste them all into one Gist (give them a `.js` extension) or put them in individual Gists.
 
 If **you are not caught up with reading**, be sure and do that this week. There are discussion posts for Chapters [one](https://canvas.newschool.edu/courses/1460205/discussion_topics/5439816), [two](https://canvas.newschool.edu/courses/1460205/discussion_topics/5450315), [three](https://canvas.newschool.edu/courses/1460205/discussion_topics/5460352), and [four](https://canvas.newschool.edu/courses/1460205/discussion_topics/5481675) in Canvas.
 
