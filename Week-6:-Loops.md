@@ -101,20 +101,29 @@ Related videos by Daniel Shiffman:
 
 The homework this week is a series of short sketches. Save each one as a [Gist](https://gist.github.com) on GitHub and paste a link in your Canvas assignment. You can paste them all into one Gist (give them a `.js` extension) or put them in individual Gists.
 
-### Homework Sketch #1: Drawing with a Loop
-[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_04.js)
+### Homework Sketch #1: Drawing a bullseye
+[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week06/homework/homework_01.js)
+
+**Assignment:** The for loop is missing. Write a for loop that draws five concentric circles.
+
+**Requirements:** The result should look (generally - don't worry if you can't get the numbers exactly right!) like the below image.
+
+![hw 1 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week06/homework/images/homework_01_requirements.png)
+
+### Homework Sketch #2: Drawing a row of with a loop
+[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week06/homework/homework_02.js)
 
 **Assignment:** The function definition for `drawSquares()` is missing. Write a function definition that uses a `for` loop to draw squares on the screen using the `rect()` function. Notice that there is an argument called `numSquares`.
 
 **Requirements:** The result should look (generally - don't worry if you can't get the numbers exactly right!) like the below image.
 
-![hw 4 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_04_requirements.png)
+![hw 2 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week06/homework/images/homework_02_requirements.png)
 
-### Homework Sketch #2: Drawing a grid
-[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/homework_05.js)
+### Homework Sketch #3: Drawing a grid
+[Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week06/homework/homework_03.js)
 
 **Assignment:** The function definition for `drawGrid()` exists but there's nothing in it! Add two `for` loops, one nested inside the other, to create the grid.
 
 **Requirements:** The result should look (generally - don't worry if you can't get the numbers exactly right!) like the below image.
 
-![hw 5 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week05/homework/images/homework_05_requirements.png)
+![hw 3 requirements](https://github.com/mimetaur/code-1-fall-2019/blob/master/week06/homework/images/homework_03_requirements.png)
