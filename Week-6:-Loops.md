@@ -99,9 +99,11 @@ Related videos by Daniel Shiffman:
 
 ## Homework
 
-**Note:** if you want to see some solutions to previous homework, check out [this example code](https://github.com/mimetaur/code-1-fall-2019/tree/master/week05/homework-review)
+**Previous Homework** if you want to see some of the solutions to previous homework that we talked about in class, check out [this example code](https://github.com/mimetaur/code-1-fall-2019/tree/master/week05/homework-review).
 
 The homework this week is a series of short sketches. Save each one as a [Gist](https://gist.github.com) on GitHub and paste a link in your Canvas assignment. You can paste them all into one Gist (give them a `.js` extension) or put them in individual Gists.
+
+You can see the in-class examples of loops I coded [here](https://github.com/mimetaur/code-1-fall-2019/tree/master/week06/examples).
 
 ### Homework Sketch #1: Drawing a bullseye
 [Start here](https://github.com/mimetaur/code-1-fall-2019/blob/master/week06/homework/homework_01.js)
