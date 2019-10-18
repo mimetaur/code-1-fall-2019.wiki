@@ -161,13 +161,13 @@ function draw() {
 
 ## Reading
 
-Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to [the discussion board](https://canvas.newschool.edu/courses/1460205/discussion_topics/5510385) in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
 
 ## Homework
 Put the code for each of your sketches in a GitHub gist (or similar) and paste the URLs into your Canvas assignment.
 
 ### Reading: Chapter 5 of Form and Code
-Post a short response to the discussion board in Canvas here.
+Post a short response to the discussion board in Canvas [here](https://canvas.newschool.edu/courses/1460205/discussion_topics/5510385).
 
 ### Sketch #1: Random circles
 I wrote a sketch that made pictures like these each time it runs:
