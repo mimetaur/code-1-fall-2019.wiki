@@ -6,8 +6,9 @@
 * **DO NOT** get caught with missing assignments when I grade on Monday. Missing an assignment is a ZERO - if you hand in something that partially works, you will get at least partial credit!
 
 ### Midterm Project
-Assigned: **Friday, October 24th**
-Due **Friday November 22nd**
+
+#### Assigned - Friday, October 24th
+#### Due - Friday November 22nd
 
 What you **will** be using in your midterm projects:
 * Variables
