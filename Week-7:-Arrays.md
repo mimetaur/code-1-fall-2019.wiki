@@ -204,7 +204,17 @@ I improved my first sketch to use different colors and sizes:
 ![homework 2 example 2](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework02_example02.png)
 ![homework 2 example 3](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework02_example03.png)
 
-Modify your first sketch to give similar results.
+Make a copy of your first sketch, and improve it to give similar results.
+
+### Sketch #3: Your own idea using arrays
+I took my ideas from the first two and made something with more interesting results here:
+
+![homework 3 example 1](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework03_example01.png)
+![homework 3 example 2](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework03_example02.png)
+![homework 3 example 3](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework03_example03.png)
+
+Try something different from my solution, but use arrays, for loops, if statements, and `random()` in your code, and make an artistic sketch of your own.
+
 
 ## Extra Credit
 
