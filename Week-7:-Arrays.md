@@ -39,6 +39,7 @@ myArray = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
 for (int i = 0; i < myArray.length; i++) {
     print(myArray[i]);
 }
+'''
 
 ## Resources
 * [What is an array? (Dan Shiffman with P5.js)](https://youtu.be/VIQoUghHSxU)
