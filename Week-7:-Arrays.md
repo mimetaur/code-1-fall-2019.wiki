@@ -1,1 +1,66 @@
-tbd
+## Intro
+* Midterm Project tbd
+
+## Topics
+* Array syntax in [P5.js](https://p5js.org/examples/arrays-array.html)
+* Why use arrays?
+* Using arrays with loops (**review**: for loops)
+* Using map() and random() with arrays
+* HSB color mode [P5.js](https://p5js.org/reference/#/p5/colorMode) reference)
+
+## Review
+
+#### Arrays
+
+Arrays are simply lists of data, and allow you to use techniques like loops to access and modify large collections of data without creating individual variables for each one. Just like loops, the main thing you should be thinking about arrays is that they are tools for you to avoid doing repetitive work.
+
+You access the values stored at the different positions in the array with an index value inside square brackets. This can be very useful in loops - this way you can loop through all the positions of an array and access the contained values:
+
+```javascript
+// create an empty array
+myArray = [];
+
+// decide how big you want the array to be, (10 in this case)
+// when you initialize it in the for loop
+for (int i = 0; i < 10; i++) {
+  // each item in the array gets assigned a random number
+  myArray[i] = random(100);
+}
+```
+
+Also remember that arrays have the property `length` that can be accessed with the "dot operator." This returns the total size of the array, making determining loop ranges very convenient. We'll see more of the dot operator when we talk about objects next week.
+
+```javascript
+// create an array of 10 letters
+myArray = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j'];
+
+// now you can use the length property
+// when you write your for loop
+for (int i = 0; i < myArray.length; i++) {
+    print(myArray[i]);
+}
+
+## Resources
+* [What is an array? (Dan Shiffman with P5.js)](https://youtu.be/VIQoUghHSxU)
+* [Arrays and loops (Dan Shiffman with P5.js)](https://youtu.be/RXWO3mFuW-I)
+* [Javascript array guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)
+
+## Examples
+
+See the examples for this week [here](https://github.com/whoisbma/Code_1_FA19/tree/master/w06_arrays). Please review them thoroughly.
+
+## Reading
+
+Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+
+## Homework
+
+
+## Extra Credit
+
+There is currently a [Manfred Mohr exhibition at Bitforms](https://mailchi.mp/bitforms/i-can-trust-the-machine?e=8b4e4fd428). Check out the exhibition, take a quick picture or a video of a work you saw there, and create and submit a p5 sketch based on it / inspired by it.
+
+* [Exhibition page](https://bitforms.art/exhibitions/mohr-2019)
+* [I can trust the machine video](https://vimeo.com/360846945)
+
+If you haved missed any homework assignments or readings, this is a good opportunity to make up some of the points!
