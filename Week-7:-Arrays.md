@@ -4,6 +4,7 @@
 * I'm catching up on grading - I'll be grading everything up to tonight's assignment on Monday/Tuesday (October 21st/22nd)
 * Some of you are **still missing** Assignment 4 and Assignment 5. Get those in by Monday!
 * **DO NOT** get caught with missing assignments when I grade on Monday. Missing an assignment is a ZERO - if you hand in something that partially works, you will get at least partial credit!
+* If you're stuck on something in one of those assignments: 1) Email me for an extension ASAP, then 2) Go to DT Study! (you don't need to be a DT student, you are enrolled in a DT class)
 
 ### Midterm Project
 
