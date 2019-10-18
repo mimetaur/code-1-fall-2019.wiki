@@ -59,6 +59,7 @@ Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to t
 
 ## Homework
 
+TBD
 
 ## Extra Credit
 
