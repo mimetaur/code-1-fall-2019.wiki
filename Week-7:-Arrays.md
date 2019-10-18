@@ -160,6 +160,39 @@ function draw() {
 }
 ```
 
+### Example 4:
+```javascript
+let diameters = [];
+
+function setup() {
+  createCanvas(600, 400);
+  
+  for (let i = 0; i < 8; i++) {
+    diameters[i] = random(10, 110);
+  }
+}
+
+function draw() {
+    background(40);
+    fill(255);
+  
+    for (let i = 0; i < diameters.length; i++) {
+      circle(i * 100, height/2, diameters[i]);
+    }
+}
+
+function mousePressed() {
+  let randomIndex = floor(random(diameters.length));
+  
+  if (random() < 0.5) {
+    diameters[randomIndex] += 50;
+  } else {
+    diameters[randomIndex] -= 50;
+  }
+  
+}
+```
+
 ## Reading
 
 Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to [the discussion board](https://canvas.newschool.edu/courses/1460205/discussion_topics/5510385) in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
