@@ -81,7 +81,7 @@ for (int i = 0; i < myArray.length; i++) {
 
 ![example 01](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/examples/example01_diameters.png)
 ```javascript
-// example01_diameter.js
+// example01_diameters.js
 // draw 5 circles, each one of a different size
 
 let diameters = [20, 95, 65, 89, 37];
@@ -99,6 +99,34 @@ function draw() {
     circle(300, height / 2, diameters[2]);
     circle(400, height / 2, diameters[3]);
     circle(500, height / 2, diameters[4]);
+}
+```
+
+### Example 2: An array of diameters (using a for loop)
+![example 02](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/examples/example02_diameters_with_loop.png)
+
+```javascript
+// example02_diameters_with_loop.js
+// draw 5 circles, each one of a different size
+// using a for loop
+
+let diameters = [20, 95, 65, 89, 37];
+
+function setup() {
+    createCanvas(600, 400);
+}
+
+function draw() {
+    background(40);
+    fill(255);
+
+    for (let i = 0; i < diameters.length; i++) {
+
+        // note how we had to add 100 to start here
+        // because otherwise, when i is equal to zero
+        // the first circle is half off the screen
+        circle(100 + (i * 100), height / 2, diameters[i]);
+    }
 }
 ```
 
