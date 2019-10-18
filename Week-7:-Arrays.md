@@ -5,6 +5,7 @@
 * Array syntax [in P5.js](https://p5js.org/examples/arrays-array.html)
 * Why use arrays?
 * Array variables and indexes (**without** for loops)
+* Trying to use an index that doesn't exist means **error** time
 * Using arrays with loops (**with** for loops)
 * Using `map()` and `random()` with arrays
 * HSB color mode [in P5.js](https://p5js.org/reference/#/p5/colorMode) reference)
