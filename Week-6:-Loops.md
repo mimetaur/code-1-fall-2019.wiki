@@ -26,7 +26,7 @@ Loops are similar to if statements in that they contain an expression that will 
 
 The difference between if statements and loops is that if statements will branch based on the resolution of the conditional, then continue on with the program. Loops however will repeatedly re-run the code inside its enclosing scope until the boolean expression resolves false.
 
-```
+```javascript
 // a conditional:
 if (true) {
   println("i will print once");
@@ -40,7 +40,7 @@ while (true) {
 
 This means that you will need to carefully control the execution of your loop with an iterating variable (usually).
 
-```
+```javascript
 int i = 0;
 while (i < 10) {
   println("i will print ten times");
@@ -55,7 +55,7 @@ So there are three components to creating a basic loop:
 
 As discussed in class, this is precisely what using a **for loop** organizes for us. Instead of having separate lines of code to accomplish each of the above, we can do it in a single line with a **for loop**:
 
-```
+```javascript
 for (int i = 0; i < 10; i++) {
   println("this will print 10 times");
 }
@@ -67,7 +67,7 @@ In parentheses, the **for loop** creates the iterator variable and sets an initi
 
 An incredibly important concept to get is how to use the iterator value inside the loop's enclosing scope. This is how you can keep track of what step the loop is on, which means you can pass different values based on the progress of the loop to whatever is inside.
 
-```
+```javascript
 for (int i = 0; i < 10; i++) {
   println("loop step " + i);
 }
@@ -77,7 +77,7 @@ for (int i = 0; i < 10; i++) {
 
 Like with any scope in programming, you can have loops inside of loops inside of loops. This is an incredibly useful technique when you're using loops in ways related to things that are multidimensional, such as for example the canvas that we use to draw on - it has x and y dimensions. The loop step increment variables can therefore be used for each dimension correspondingly, for example x dimension for i and y dimension for y. See the examples in the link below.
 
-```
+```javascript
 for (int i = 0; i < 10; i++) {
   for (int j = 0; j < 10; j++) {
     println("this will print 100 times");

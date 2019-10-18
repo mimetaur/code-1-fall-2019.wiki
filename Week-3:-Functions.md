@@ -24,7 +24,7 @@ Functions have three important features:
 2. a set of arguments (related: parameters) (optional)
 3. a return value (optional)
 
-```
+```javascript
 function doNothing() {
 
 }
@@ -32,14 +32,15 @@ function doNothing() {
 
 This is a valid but useless function, it has a name, no arguments, no return value.
 
-```
+```javascript
 function doSideEffects() {
   let num = 10;
   print("This just prints something. It made a variable but didn't use it");
 }
 ```
 This function only has side effects - it takes no arguments and returns no value.
-```
+
+```javascript
 function printSomeNums(a, b, c) {
   print(a + " " + b + " " + c);
 }
@@ -51,7 +52,7 @@ This function takes three arguments. It doesn't make any assumptions about what 
 2. Call `printSomeNums(0.5,1.25,0.25)` and the result is `0.5 1.25 0.25`.
 3. You can even call `printSomeNums("hello", "every", "one");` and p5 would print `Hello every one`. Because printSomeNums is just a name you are using to describe the functions, it doesn't guarantee numbers!
 
-```
+```javascript
 function addTwoNumbers(n1, n2) {
   return n1 + n2;
 }
@@ -59,7 +60,7 @@ function addTwoNumbers(n1, n2) {
 
 This function has two arguments and it returns their sum. Call `addTwoNumbers(1,2)` and you will get the result `3`.
 
-```
+```javascript
 function addTwoNumbers(numberOne=100,numberTwo=200) {
   return numberOne + numberTwo;
 }

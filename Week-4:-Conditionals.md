@@ -22,7 +22,7 @@
 
 A simple example and how it might look in code:
 
-```
+```javascript
 // question: should i take an umbrella to work today?
 // - if its raining, i should take an umbrella.
 // - or, if it looks cloudy, i should an umbrella.
