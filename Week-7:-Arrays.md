@@ -79,6 +79,7 @@ for (int i = 0; i < myArray.length; i++) {
 
 ### Example 1: An Array of diameters
 
+![example 01](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/examples/example01_diameters.png)
 ```javascript
 // example01_diameter.js
 // draw 5 circles, each one of a different size
