@@ -130,6 +130,35 @@ function draw() {
 }
 ```
 
+### Example 3: Random diameters
+
+![example 3](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/examples/example_03_random_diameters.png)
+
+```javascript
+// example02_random_diameters.js
+// makes 5 circles of random sizes
+
+let diameters = [];
+
+function setup() {
+    createCanvas(600, 400);
+
+    let numCircles = 5;
+    for (let i = 0; i < numCircles; i++) {
+        diameters[i] = random(10, 100);
+    }
+}
+
+function draw() {
+    background(40);
+    fill(255);
+
+    for (let i = 0; i < diameters.length; i++) {
+        circle(100 + (i * 100), height / 2, diameters[i]);
+    }
+}
+```
+
 ## Reading
 
 Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
