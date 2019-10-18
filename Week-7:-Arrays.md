@@ -236,6 +236,44 @@ function mousePressed() {
 }
 ```
 
+
+### Example 6: Random boxes using HSB
+
+![example 6](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/examples/example_06_boxes_hue_sat_bright.png)
+
+```javascript
+let numBoxes = 6;
+let boxXLocations = [];
+let boxHues = [];
+
+function setup() {
+  createCanvas(600, 400);
+
+  for (let i = 0; i <= numBoxes; i++) {
+    boxXLocations[i] = floor(random(50, width - 50));
+    boxHues[i] = floor(random(280,320));
+  }
+}
+
+function draw() {
+  colorMode(RGB);
+  background(240);
+
+  fill(100);
+  noStroke();
+  rectMode(CENTER);
+
+  colorMode(HSB);
+  for (let i = 0; i < boxXLocations.length; i++) {
+    fill(boxHues[i],80,80);
+    rect(boxXLocations[i],height/2,50,50);
+  }
+
+  print(boxHues);
+  noLoop();
+}
+```
+
 ## Reading
 
 Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to [the discussion board](https://canvas.newschool.edu/courses/1460205/discussion_topics/5510385) in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
