@@ -2,14 +2,14 @@
 * Midterm Project tbd
 
 ## Topics
-* Array syntax [in P5.js](https://p5js.org/examples/arrays-array.html)
+* [Array syntax in P5.js](https://p5js.org/examples/arrays-array.html)
 * Why use arrays?
 * Array variables and indexes (**without** for loops)
 * Trying to use an index that doesn't exist means **error** time
 * The `.length` property
 * Using arrays with loops (**with** for loops)
 * Using `map()` and `random()` with arrays
-* HSB color mode [in P5.js](https://p5js.org/reference/#/p5/colorMode) reference)
+* [HSB color mode in P5.js](https://p5js.org/reference/#/p5/colorMode) reference)
 
 ## Review
 
@@ -51,7 +51,7 @@ for (int i = 0; i < myArray.length; i++) {
 
 ## Examples
 
-See the examples for this week [here](https://github.com/whoisbma/Code_1_FA19/tree/master/w06_arrays). Please review them thoroughly.
+TBD
 
 ## Reading
 
