@@ -136,7 +136,7 @@ function draw() {
 ![example 3](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/examples/example_03_random_diameters.png)
 
 ```javascript
-// example02_random_diameters.js
+// example03_random_diameters.js
 // makes 5 circles of random sizes
 
 let diameters = [];
@@ -164,6 +164,11 @@ function draw() {
 ![example 3](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/examples/example_03_random_diameters.png)
 
 ```javascript
+// example04_random_diameters_mouse.js
+// makes 8 circles of random sizes
+// they increase or decrease randomly when
+// the mouse is pressed
+
 let diameters = [];
 
 function setup() {
@@ -190,6 +195,42 @@ function mousePressed() {
     diameters[randomIndex] += 50;
   } else {
     diameters[randomIndex] -= 50;
+  }
+
+}
+```
+
+### Example 5: An Array of Words
+
+![example 5](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/examples/example_05_random_words.png)
+
+```javascript
+// example05_word_array.js
+// a collection of words
+// pressing the mouse shows a different word
+// loops back around to the beginning
+
+let nounIndex = 0;
+let nouns = ["cat", "television", "subway", "javascript", "computers"];
+
+function setup() {
+  createCanvas(600, 400);
+}
+
+function draw() {
+  background(100);
+  fill(210);
+
+  textSize(64);
+  text(nouns[nounIndex], 100, height/2);
+}
+
+function mousePressed() {
+  nounIndex++;
+
+
+  if (nounIndex >= nouns.length) {
+    nounIndex = 0;
   }
 
 }
