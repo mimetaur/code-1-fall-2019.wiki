@@ -160,13 +160,15 @@ function draw() {
 }
 ```
 
-### Example 4:
+### Example 4: Random diameters with mouse input
+![example 3](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/examples/example_03_random_diameters.png)
+
 ```javascript
 let diameters = [];
 
 function setup() {
   createCanvas(600, 400);
-  
+
   for (let i = 0; i < 8; i++) {
     diameters[i] = random(10, 110);
   }
@@ -175,7 +177,7 @@ function setup() {
 function draw() {
     background(40);
     fill(255);
-  
+
     for (let i = 0; i < diameters.length; i++) {
       circle(i * 100, height/2, diameters[i]);
     }
@@ -183,13 +185,13 @@ function draw() {
 
 function mousePressed() {
   let randomIndex = floor(random(diameters.length));
-  
+
   if (random() < 0.5) {
     diameters[randomIndex] += 50;
   } else {
     diameters[randomIndex] -= 50;
   }
-  
+
 }
 ```
 
