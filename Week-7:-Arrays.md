@@ -1,5 +1,25 @@
 ## Intro
-* Midterm Project tbd
+
+### Midterm Project
+Assigned: **Friday, October 24th**
+Due **Friday November 22nd**
+
+What you **will** be using in your midterm projects:
+* Variables
+* Functions
+* If and else statements (conditionals)
+* Loops
+* **Arrays** (today's topic)
+* **Objects** (next week's topic)
+
+What you **don't** need to use in your midterm projects:
+* Coordinate systems (`translate()`, `rotate()`, etc)
+* Specific drawing functions (you can use anything you want - `rect()`, `ellipse()`, and so on)
+
+### Review
+This week we're going right into it, because we'll be reviewing for loops as part of arrays (as you will see they are connected.)
+
+If you need review on a past topic (functions, if statements) — *please* stop by DT Study, they can help! And if you haven't watched the associated Coding Train videos I link to, please do! And of course, you can also email me.
 
 ## Topics
 * [Array syntax in P5.js](https://p5js.org/examples/arrays-array.html)
@@ -11,7 +31,7 @@
 * Using `map()` and `random()` with arrays
 * [HSB color mode in P5.js](https://p5js.org/reference/#/p5/colorMode) reference)
 
-## Review
+## Summary
 
 #### Arrays
 
