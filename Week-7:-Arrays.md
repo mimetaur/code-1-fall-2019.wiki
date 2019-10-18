@@ -165,7 +165,33 @@ Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to t
 
 ## Homework
 
-TBD
+### Homework #1: Random circles
+I wrote a sketch that made pictures like these each time it runs:
+![homework example 1](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework01_example01.png)
+![homework example 2](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework01_example02.png)
+![homework example 3](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework01_example03.png)
+
+Make your own version of this sketch, that produces similar results. You can start with this example code:
+
+```javascript
+let numCircles = 10;
+// you'll need to make some arrays here
+
+function setup() {
+  createCanvas(600, 400);
+
+  for (let i = 0; i < numCircles; i++) {
+    // fill those arrays with random values
+  }
+}
+
+function draw() {
+  background(180);
+  for (let i = 0; i < numCircles; i++) {
+    // use the numbers in your arrays to draw random circles
+  }
+}
+```
 
 ## Extra Credit
 
