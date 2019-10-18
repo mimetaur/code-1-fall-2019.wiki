@@ -164,8 +164,12 @@ function draw() {
 Read chapter 5 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
 
 ## Homework
+Put the code for each of your sketches in a GitHub gist (or similar) and paste the URLs into your Canvas assignment.
 
-### Homework #1: Random circles
+1. Reading: Chapter 5 of Form and Code
+Post a short response to the discussion board in Canvas here.
+
+2. Sketch #1: Random circles
 I wrote a sketch that made pictures like these each time it runs:
 ![homework example 1](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework01_example01.png)
 ![homework example 2](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework01_example02.png)
@@ -192,6 +196,15 @@ function draw() {
   }
 }
 ```
+
+3. Sketch #2: Randomly colored/sized circles
+I improved my first sketch to use different colors and sizes:
+
+![homework 2 example 1](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework02_example01.png)
+![homework 2 example 2](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework02_example02.png)
+![homework 2 example 3](https://github.com/mimetaur/code-1-fall-2019/blob/master/week07/homework/homework02_example03.png)
+
+Modify your first sketch to give similar results.
 
 ## Extra Credit
 
