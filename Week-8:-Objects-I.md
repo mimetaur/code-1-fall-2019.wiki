@@ -150,9 +150,12 @@ P5.js videos:
 
 ## Reading
 
-Read chapter 7 of FORM + CODE and post a short (~100 word) reading response to the discussion board in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+Read chapter 6 of FORM + CODE and post a short (~100 word) reading response to [the discussion board](#) in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
 
 ## Homework
+
+### Reading: Chapter 6 of Form and Code
+Post a short response to the discussion board in Canvas [here](#).
 
 There are two homework sketches due for next week. Feel free to use either Processing or P5.js as usual though if you want to use P5.js you'll need to research the use of classes/objects in Javascript, it's a little different. Check the resources above.
 
