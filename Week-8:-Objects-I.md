@@ -173,6 +173,43 @@ function drawCircle() {
 }
 ```
 
+```javascript
+// week 8 example 7
+// an array of circles
+
+let circles = [];
+
+function setup() {
+  createCanvas(400, 400);
+
+  // this for loop is
+  // MAKING the circles
+  // there are no circle objects until this runs
+  for (let i = 0; i < 10; i++) {
+    circles[i] = {
+      x: random(width),
+      y: random(height),
+      diameter: random(25, 75),
+      color: color(random(200,255),random(200,255),random(0,100),random(100,200))
+    };
+  }
+}
+
+function draw() {
+  background(240);
+
+  for (let i = 0; i < circles.length; i++) {
+    drawCircle(circles[i].x, circles[i].y, circles[i].diameter, circles[i].color);
+  }
+}
+
+function drawCircle(x, y, d, c) {
+  strokeWeight(2);
+  fill(c);
+  circle(x, y, d);
+}
+```
+
 ## Resources
 
 Videos about objects in p5.js:
