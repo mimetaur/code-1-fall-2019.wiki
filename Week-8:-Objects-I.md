@@ -1,10 +1,13 @@
 ## Intro
 * Midterm - it's due November 15th. More information [below](https://github.com/mimetaur/code-1-fall-2019/wiki/Week-8:-Objects-I#midterm-criteria).
-* Homework - get it in!
+* Homework - get it in! If it's messed up, take the 3 out of 5 and move on with your life!
 
 ## Topics
-* Objects in JavaScript
-* Using objects in arrays
+* Objects in JavaScript: Part I
+* Today we're using "object literals" - sometimes called "dictionaries" in other programming languages.
+* Our objects are still kind of "dumb" - they can hold information but they can't DO anything themselves.
+* Using object literals in arrays
+* Next week we'll look at classes and instances of classes (which are ALSO called objects in JavaScript - confusing!)
 
 ## Examples
 ```javascript
@@ -85,99 +88,102 @@ function draw() {
 
 ```javascript
 // week 8 example 4
-// drawing a circle using a bunch of variables
-let circleX;
-let circleY;
-let circleDiameter;
-let circleRed;
-let circleGreen;
-let circleBlue;
+// drawing a bubble using a bunch of variables
+let bubbleX;
+let bubbleY;
+let bubbleRadius;
+let bubbleRed;
+let bubbleGreen;
+let bubbleBlue;
 
 function setup() {
   createCanvas(400, 400);
 
-  circleX = width / 2;
-  circleY = height / 2;
-  circleDiameter = 100;
-  circleRed = 200;
-  circleGreen = 120;
-  circleBlue = 0;
+  bubbleX = width / 2;
+  bubbleY = height / 2;
+  bubbleRadius = 150;
+  bubbleRed = 200;
+  bubbleGreen = 220;
+  bubbleBlue = 0;
 }
 
 function draw() {
-  background(220);
-  drawCircle();
+  background(240);
+  drawBubble();
 }
 
-function drawCircle() {
+function drawBubble() {
+  stroke(40);
   strokeWeight(2);
-  fill(circleRed, circleGreen, circleBlue);
-  circle(circleX, circleY, circleDiameter);
+  fill(bubbleRed, bubbleGreen, bubbleBlue);
+  ellipse(bubbleX, bubbleY, bubbleRadius);
 }
 ```
 
 ```javascript
 // week 8 example 5
-// drawing a circle using an object
-let mycircle = {};
+// drawing a bubble using an object
+let bubble = {};
 
 function setup() {
   createCanvas(400, 400);
 
-  mycircle.x = width / 2;
-  mycircle.y = height / 2;
-  mycircle.diameter = 100;
-  mycircle.red = 200;
-  mycircle.green = 120;
-  mycircle.blue = 0;
+  bubble.x = width / 2;
+  bubble.y = height / 2;
+  bubble.r = 150;
+  bubble.red = 220;
+  bubble.green = 200;
+  bubble.blue = 0;
 }
 
 function draw() {
-  background(220);
-  drawCircle();
+  background(240);
+  drawBubble();
 }
 
-function drawCircle() {
+function drawBubble() {
+  stroke(40);
   strokeWeight(2);
-  fill(mycircle.red, mycircle.green, mycircle.blue);
-  circle(mycircle.x, mycircle.y, mycircle.diameter);
+  fill(bubble.red, bubble.green, bubble.blue);
+  ellipse(bubble.x, bubble.y, bubble.r);
 }
 ```
 
 ```javascript
 // week 8 example 6
-// drawing a circle using an object
+// drawing a bubble using an object
 // and the p5 color type
-let mycircle = {};
+let bubble = {};
 
 function setup() {
   createCanvas(400, 400);
 
-  mycircle.x = width / 2;
-  mycircle.y = height / 2;
-  mycircle.diameter = 100;
+  bubble.x = width / 2;
+  bubble.y = height / 2;
+  bubble.r = 150;
 
-  // you could also use mycircle.color = color("#c87800");
-  mycircle.color = color(200, 120, 0);
+  // you could also use bubble.color = color("#c87800");
+  bubble.color = color(220, 160, 0);
 }
 
 function draw() {
   background(220);
-  drawCircle();
+  drawBubble();
 }
 
-function drawCircle() {
+function drawBubble() {
+  stroke(40);
   strokeWeight(2);
-  fill(mycircle.color);
-  circle(mycircle.x, mycircle.y, mycircle.diameter);
+  fill(bubble.color);
+  ellipse(bubble.x, bubble.y, bubble.r);
 }
 ```
 
 ```javascript
 // week 8 example 7
-// an array of circles
+// an array of bubbles
 
-let circles = [];
+let bubbles = [];
 
 function setup() {
   createCanvas(400, 400);
@@ -186,11 +192,11 @@ function setup() {
   // MAKING the circles
   // there are no circle objects until this runs
   for (let i = 0; i < 10; i++) {
-    circles[i] = {
+    bubbles[i] = {
       x: random(width),
       y: random(height),
-      diameter: random(25, 75),
-      color: color(random(200,255),random(200,255),random(0,100),random(100,200))
+      r: random(25, 75),
+      color: color(random(180,255),random(180,255),random(0,100),random(80,220))
     };
   }
 }
@@ -198,15 +204,70 @@ function setup() {
 function draw() {
   background(240);
 
-  for (let i = 0; i < circles.length; i++) {
-    drawCircle(circles[i].x, circles[i].y, circles[i].diameter, circles[i].color);
+  for (let i = 0; i < bubbles.length; i++) {
+    drawBubble(bubbles[i].x, bubbles[i].y, bubbles[i].r, bubbles[i].color);
   }
 }
 
-function drawCircle(x, y, d, c) {
+function drawBubble(x, y, r, c) {
+  stroke(40);
   strokeWeight(2);
   fill(c);
-  circle(x, y, d);
+  ellipse(x, y, r);
+}
+```
+
+```javascript
+// week 8 example 7
+// a bubble maker
+
+let bubbles = [];
+let counter = 0;
+
+function setup() {
+  createCanvas(400, 400);
+  frameRate(25);
+}
+
+function draw() {
+  background(240);
+
+  if (counter > 25) {
+    createBubble();
+    counter = 0;
+  }
+
+  for (let i = 0; i < bubbles.length; i++) {
+    drawBubble(bubbles[i]);
+    moveBubble(bubbles[i])
+  }
+  counter++;
+}
+
+function createBubble() {
+  // we made a new bubble
+  // but it isn't getting drawn anywhere yet!
+  // it isn't part of the bubbles array
+  let myNewBubble = {
+    x : random(width * 0.2, width * 0.8),
+    y : height + 50,
+    r: random(25, 50),
+    c: color(random(180,255),random(0,100),random(180,255),random(80,120))
+  }
+  // we haven't looked at push yet
+  // it adds the bubble to the end of the array
+  bubbles.push(myNewBubble);
+}
+
+function drawBubble(aBubble) {
+  stroke(100);
+  fill(aBubble.c);
+  ellipse(aBubble.x, aBubble.y, aBubble.r);
+}
+
+function moveBubble(aBubble) {
+  aBubble.y = aBubble.y - 1;
+  aBubble.x = aBubble.x + random(-2,2);
 }
 ```
 
