@@ -121,6 +121,40 @@ function drawBubble() {
 ```
 
 ```javascript
+// week 8 example 4.5
+// drawing a bubble using a bunch of variables
+// uses for..of loop
+
+let bubbles = [];
+
+function setup() {
+  createCanvas(400, 400);
+  setupBubbles();
+}
+
+function draw() {
+  background(240);
+
+  for (let bubble of bubbles) {
+    fill(bubble.c)
+    ellipse(bubble.x, bubble.y, bubble.r)
+  }
+}
+
+function setupBubbles() {
+  // make some bubbles
+  for (let i = 0; i < 5; i++) {
+    bubbles[i] = {
+      x: floor(random(width)),
+      y: floor(random(height)),
+      r: floor(random(25, 75)),
+      c: color("#c87800")
+    }
+  }
+}
+```
+
+```javascript
 // week 8 example 5
 // drawing a bubble using an object
 let bubble = {};
