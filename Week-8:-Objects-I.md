@@ -120,39 +120,7 @@ function drawBubble() {
 }
 ```
 
-```javascript
-// week 8 example 7.5
-// drawing an array of bubbles
-// uses for..of loop
 
-let bubbles = [];
-
-function setup() {
-  createCanvas(400, 400);
-  setupBubbles();
-}
-
-function draw() {
-  background(240);
-
-  for (let bubble of bubbles) {
-    fill(bubble.c)
-    ellipse(bubble.x, bubble.y, bubble.r)
-  }
-}
-
-function setupBubbles() {
-  // make some bubbles
-  for (let i = 0; i < 5; i++) {
-    bubbles[i] = {
-      x: floor(random(width)),
-      y: floor(random(height)),
-      r: floor(random(25, 75)),
-      c: color("#c87800")
-    }
-  }
-}
-```
 
 ```javascript
 // week 8 example 5
@@ -248,6 +216,40 @@ function drawBubble(x, y, r, c) {
   strokeWeight(2);
   fill(c);
   ellipse(x, y, r);
+}
+```
+
+```javascript
+// week 8 example 7.5
+// drawing an array of bubbles
+// uses for..of loop
+
+let bubbles = [];
+
+function setup() {
+  createCanvas(400, 400);
+  setupBubbles();
+}
+
+function draw() {
+  background(240);
+
+  for (let bubble of bubbles) {
+    fill(bubble.c)
+    ellipse(bubble.x, bubble.y, bubble.r)
+  }
+}
+
+function setupBubbles() {
+  // make some bubbles
+  for (let i = 0; i < 5; i++) {
+    bubbles[i] = {
+      x: floor(random(width)),
+      y: floor(random(height)),
+      r: floor(random(25, 75)),
+      c: color("#c87800")
+    }
+  }
 }
 ```
 
