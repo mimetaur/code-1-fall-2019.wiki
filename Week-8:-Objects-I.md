@@ -68,6 +68,35 @@ function drawCircle() {
 }
 ```
 
+```javascript
+// week 8 example 3
+// drawing a circle using an object
+// and the p5 color type
+let mycircle = {};
+
+function setup() {
+  createCanvas(400, 400);
+
+  mycircle.x = width / 2;
+  mycircle.y = height / 2;
+  mycircle.diameter = 100;
+
+  // you could also use mycircle.color = color("#c87800");
+  mycircle.color = color(200, 120, 0);
+}
+
+function draw() {
+  background(220);
+  drawCircle();
+}
+
+function drawCircle() {
+  strokeWeight(2);
+  fill(mycircle.color);
+  circle(mycircle.x, mycircle.y, mycircle.diameter);
+}
+```
+
 ## Resources
 
 Videos about objects in p5.js:
