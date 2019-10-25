@@ -271,6 +271,137 @@ function moveBubble(aBubble) {
 }
 ```
 
+```javascript
+// week 8 example 8
+// a player object
+// for the start of a Pac Man game
+
+let player = {};
+
+function setup() {
+  createCanvas(600, 400);
+  player.x = width / 2;
+  player.y = height / 2;
+  player.c = color("#942a24");
+  player.r = 50;
+}
+
+function draw() {
+  background(0);
+
+  drawPlayer();
+  movePlayer();
+}
+
+function drawPlayer() {
+  stroke(180);
+  strokeWeight(1);
+  fill(player.c);
+  ellipse(player.x, player.y, player.r);
+}
+
+function movePlayer() {
+  if (player.y < 0) {
+    player.y = height;
+  }
+  if (player.y > height) {
+    player.y = 0;
+  }
+  if (player.x < 0) {
+    player.x = width;
+  }
+  if (player.x > width) {
+    player.x = 0
+  }
+}
+
+function keyPressed() {
+  if (keyCode == LEFT_ARROW) {
+    player.x = player.x - 10;
+  } else if (keyCode == RIGHT_ARROW) {
+    player.x = player.x + 10;
+  }
+
+  if (keyCode == UP_ARROW) {
+    player.y = player.y - 10;
+  } else if (keyCode == DOWN_ARROW) {
+    player.y = player.y + 10;
+  }
+}
+```
+
+```javascript
+// week 8 example 9
+// a player object
+// for the start of a snake game
+
+let player = {};
+
+function setup() {
+  createCanvas(600, 400);
+  player.x = width / 2;
+  player.y = height / 2;
+  player.c = color("#05bb26");
+  player.r = 25;
+  player.tail = [];
+}
+
+function draw() {
+  background(30);
+
+  drawPlayer();
+  checkBounds();
+  addToTail();
+}
+
+function drawPlayer() {
+  noStroke();
+  fill(player.c);
+  rectMode(CENTER);
+  rect(player.x, player.y, player.r, player.r);
+  for (let i = 0; i < player.tail.length; i++) {
+    rect(player.tail[i].x, player.tail[i].y, player.r, player.r);
+  }
+}
+
+function checkBounds() {
+  if (player.y < 0) {
+    player.y = height;
+  }
+  if (player.y > height) {
+    player.y = 0;
+  }
+  if (player.x < 0) {
+    player.x = width;
+  }
+  if (player.x > width) {
+    player.x = 0
+  }
+}
+
+function addToTail() {
+  let newTailPiece = {
+    x: player.x,
+    y: player.y
+  }
+  player.tail.push(newTailPiece);
+}
+
+function keyPressed() {
+  if (keyCode == LEFT_ARROW) {
+    player.x = player.x - 10;
+  } else if (keyCode == RIGHT_ARROW) {
+    player.x = player.x + 10;
+  }
+
+  if (keyCode == UP_ARROW) {
+    player.y = player.y - 10;
+  } else if (keyCode == DOWN_ARROW) {
+    player.y = player.y + 10;
+  }
+}
+```
+
 ## Resources
 
 Videos about objects in p5.js:
