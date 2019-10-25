@@ -40,6 +40,34 @@ function drawCircle() {
 }
 ```
 
+```javascript
+// week 8 example 2
+// drawing a circle using an object
+let mycircle = {};
+
+function setup() {
+  createCanvas(400, 400);
+
+  mycircle.x = width / 2;
+  mycircle.y = height / 2;
+  mycircle.diameter = 100;
+  mycircle.red = 200;
+  mycircle.green = 120;
+  mycircle.blue = 0;
+}
+
+function draw() {
+  background(220);
+  drawCircle();
+}
+
+function drawCircle() {
+  strokeWeight(2);
+  fill(mycircle.red, mycircle.green, mycircle.blue);
+  circle(mycircle.x, mycircle.y, mycircle.diameter);
+}
+```
+
 ## Resources
 
 Videos about objects in p5.js:
