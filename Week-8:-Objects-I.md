@@ -411,15 +411,77 @@ Videos about objects in p5.js:
 
 ## Reading
 
-Read chapter 6 of FORM + CODE and post a short (~100 word) reading response to [the discussion board](#) in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
+Read chapter 6 of FORM + CODE and post a short (~100 word) reading response to [the discussion board](https://canvas.newschool.edu/courses/1460205/discussion_topics/5519783) in Canvas. I will link to the PDF and the discussion board in the Canvas assignment page.
 
 ## Homework
 
 ### Reading: Chapter 6 of Form and Code
-Post a short response to the discussion board in Canvas [here](#).
+Post a short response to the discussion board in Canvas [here](https://canvas.newschool.edu/courses/1460205/discussion_topics/5519783).
+
+### Midterm Progress
+Each week I want to see progress alongside your homework in Canvas! That can be snippets of code (even if they don't run), or clear articulation of what it is your midterm does. It can even be some questions for me to answer! **DO NOT** start this on November 14th, I promise you that you will be sorry!
 
 ### Sketches
-TBD
+* Take three sketches you made previously, at any point in the semester.
+* Update each one to use an object somewhere you did not previously.
+* Take one example that used for loops, or arrays, and update it to use arrays of objects.
+* **At the top add comments showing which assignment it was** for example `// week 4, assignment 2`
+
+```javascript
+// here's an example that now uses objects
+// DON'T JUST COPY THIS ONE
+
+let box = {};
+let lines = {};
+
+function setup() {
+  createCanvas(400, 400);
+  angleMode(DEGREES);
+
+  box.x = width / 2;
+  box.y = height / 2;
+  box.w = width * 0.86;
+  box.h = height * 0.86;
+  box.stroke = color("#887987");
+
+  lines.x = width / 2;
+  lines.y = width / 2;
+  lines.size = 1.68;
+  lines.stroke = color("#9D2D35");
+  lines.angle = 45;
+}
+
+function draw() {
+  background("#E6E0E2");
+  drawBox();
+  drawLines();
+}
+
+function drawBox() {
+  push();
+  rectMode(CENTER);
+  stroke(box.stroke);
+  noFill();
+
+  translate(box.x, box.y);
+
+  rect(0, 0, box.w, box.h);
+  pop();
+}
+
+function drawLines() {
+  push();
+  stroke(lines.stroke);
+
+  translate(lines.x, lines.y);
+  scale(lines.size);
+  rotate(lines.angle);
+
+  line(0, -100, 0, 100);
+  line(-100, 0, 100, 0);
+  pop();
+}
+```
 
 ## Midterm
 The midterm is **due in three weeks**, **November 15th at 3PM** - you'll need to submit via canvas as usual.
