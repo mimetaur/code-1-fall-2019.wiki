@@ -426,6 +426,8 @@ Each week I want to see progress alongside your homework in Canvas! That can be 
 * Update each one to use an object somewhere you did not previously.
 * Take one example that used for loops, or arrays, and update it to use arrays of objects.
 * **At the top add comments showing which assignment it was** for example `// week 4, assignment 2`
+* Send me links to each sketch. It can be to either a GitHub repository or a Gist (or, in extenuating circumstances, a p5.js editor link), and put a `.js` on the end of your files!
+* Try out putting all your files in one Gist this week, and sending me one link.
 
 ```javascript
 // here's an example that now uses objects
