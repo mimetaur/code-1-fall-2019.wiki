@@ -1,5 +1,5 @@
 ## Intro
-* Midterm - it's due November 15th.
+* Midterm - it's due November 15th. More information [below](https://github.com/mimetaur/code-1-fall-2019/wiki/Week-8:-Objects-I#midterm-criteria).
 * Homework - get it in!
 
 ## Topics
