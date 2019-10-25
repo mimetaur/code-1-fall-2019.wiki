@@ -218,7 +218,7 @@ function drawBubble(x, y, r, c) {
 ```
 
 ```javascript
-// week 8 example 7
+// week 8 example 8
 // a bubble maker
 
 let bubbles = [];
@@ -272,7 +272,7 @@ function moveBubble(aBubble) {
 ```
 
 ```javascript
-// week 8 example 8
+// week 8 example 9
 // a player object
 // for the start of a Pac Man game
 
@@ -331,7 +331,7 @@ function keyPressed() {
 ```
 
 ```javascript
-// week 8 example 9
+// week 8 example 10
 // a player object
 // for the start of a snake game
 
