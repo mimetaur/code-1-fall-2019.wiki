@@ -9,6 +9,82 @@
 ## Examples
 ```javascript
 // week 8 example 1
+// object intro
+let player = {
+  name: "Nathan",
+  score: 12000,
+  isPlaying: true
+};
+
+function setup() {
+  createCanvas(400, 400);
+}
+
+function draw() {
+  background(220);
+
+  print(player.name);
+  print(player.score);
+  print(player.isPlaying);
+  print(player);
+
+  noLoop();
+}
+```
+
+```javascript
+// week 8 example 2
+// nested objects
+
+let player = {
+  name: "Nathan",
+  score: {
+    highScore: 12000
+  },
+  isPlaying: true
+};
+
+function setup() {
+  createCanvas(400, 400);
+}
+
+function draw() {
+  background(220);
+  print(player.score.highScore);
+  print(player);
+
+  noLoop();
+}
+```
+
+```javascript
+// week 8 example 3
+// a random value added to an object
+
+let player = {
+  name: "Nathan",
+  score: {
+    highScore: 12000
+  },
+  isPlaying: true
+};
+
+function setup() {
+  createCanvas(400, 400);
+  player.score.currentScore = floor(random(0,player.score.highScore));
+}
+
+function draw() {
+  background(220);
+  print(player.score.currentScore);
+  print(player);
+
+  noLoop();
+}
+```
+
+```javascript
+// week 8 example 4
 // drawing a circle using a bunch of variables
 let circleX;
 let circleY;
@@ -41,7 +117,7 @@ function drawCircle() {
 ```
 
 ```javascript
-// week 8 example 2
+// week 8 example 5
 // drawing a circle using an object
 let mycircle = {};
 
@@ -69,7 +145,7 @@ function drawCircle() {
 ```
 
 ```javascript
-// week 8 example 3
+// week 8 example 6
 // drawing a circle using an object
 // and the p5 color type
 let mycircle = {};
