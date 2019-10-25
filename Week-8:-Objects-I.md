@@ -6,8 +6,39 @@
 * Objects in JavaScript
 * Using objects in arrays
 
-## Review
-TBD
+## Examples
+```javascript
+// week 8 example 1
+// drawing a circle using a bunch of variables
+let circleX;
+let circleY;
+let circleDiameter;
+let circleRed;
+let circleGreen;
+let circleBlue;
+
+function setup() {
+  createCanvas(400, 400);
+
+  circleX = width / 2;
+  circleY = height / 2;
+  circleDiameter = 100;
+  circleRed = 200;
+  circleGreen = 120;
+  circleBlue = 0;
+}
+
+function draw() {
+  background(220);
+  drawCircle();
+}
+
+function drawCircle() {
+  strokeWeight(2);
+  fill(circleRed, circleGreen, circleBlue);
+  circle(circleX, circleY, circleDiameter);
+}
+```
 
 ## Resources
 
