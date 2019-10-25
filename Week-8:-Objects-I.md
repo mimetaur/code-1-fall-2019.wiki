@@ -121,8 +121,8 @@ function drawBubble() {
 ```
 
 ```javascript
-// week 8 example 4.5
-// drawing a bubble using a bunch of variables
+// week 8 example 7.5
+// drawing an array of bubbles
 // uses for..of loop
 
 let bubbles = [];
