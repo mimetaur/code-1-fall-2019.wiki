@@ -262,6 +262,53 @@ class Bubble {
 }
 ```
 
+### Week 9 Example 4: Drawing an array of bubbles
+
+```javascript
+// week 9 example 4
+// an array of bubbles (using classes)
+
+let bubbles = [];
+
+function setup() {
+  createCanvas(400, 400);
+
+  for (let i = 0; i < floor(random(100,500)); i++) {
+    let c = color(random(255),0,80);
+    let b = new Bubble(random(width*0.2,width*0.8), random(height*0.35,height*0.7), random(10,70), c, random(50, 150));
+    bubbles.push(b);
+  }
+  noLoop();
+}
+
+function draw() {
+  background(240);
+  for (let i = 0; i < bubbles.length; i++) {
+    bubbles[i].draw();
+  }
+}
+
+class Bubble {
+  constructor(x, y, r, fillColor, alpha) {
+    this.x = x;
+    this.y = y;
+    this.r = r; // radius
+
+    this.fillColor = fillColor;
+    this.fillColor.setAlpha(alpha);
+
+    this.strokeColor = color("#222222");
+    this.strokeColor.setAlpha(alpha);
+  }
+
+  draw() {
+    stroke(this.strokeColor);
+    strokeWeight(2);
+    fill(this.fillColor);
+    ellipse(this.x, this.y, this.r);
+  }
+}
+```
 
 ## Resources
 ### Coding Train videos on Classes and Objects
