@@ -131,6 +131,40 @@ class Dog {
 }
 ```
 
+## Examples
+```javascript
+// week 9 example 1
+// drawing a bubble
+let bubble;
+
+function setup() {
+  createCanvas(400, 400);
+  bubble = new Bubble();
+}
+
+function draw() {
+  background(240);
+  bubble.draw();
+}
+
+class Bubble {
+  constructor() {
+    this.x = width / 2;
+    this.y = height / 2;
+    this.r = 150; // radius
+    this.color = color("#ffcc00");
+    this.strokeColor = color("#222222");
+  }
+
+  draw() {
+    stroke(this.strokeColor);
+    strokeWeight(2);
+    fill(this.color);
+    ellipse(this.x, this.y, this.r);
+  }
+}
+```
+
 
 ## Resources
 ### Coding Train videos on Classes and Objects
