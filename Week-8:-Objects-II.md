@@ -642,3 +642,11 @@ class Snake {
 * [The for...of loop](https://www.youtube.com/watch?v=Y8sMnRQYr3c&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
 
 ## Homework
+
+### NO READING this week.
+
+### Midterm Progress
+I want to see more midterm progress alongside your homework in Canvas! That can be snippets of code (even if they don't run), or clear articulation of what it is your midterm does. It can even be some questions for me to answer.
+
+### Convert your sketches from last week to use classes
+Use classes (like in the example above) instead of object literals. Paste links to Gists or similar in Canvas.
