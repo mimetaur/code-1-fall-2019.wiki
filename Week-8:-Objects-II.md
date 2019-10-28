@@ -69,6 +69,69 @@ class Dog {
 }
 ```
 
+You can also use arguments to set the **properties** of the object:
+
+```javascript
+let dog;
+
+function setup() {
+  createCanvas(400, 400);
+  dog = new Dog(34, "hello");
+}
+
+function draw() {
+  background(220);
+  print("Age: " + dog.age);
+  dog.bark();
+  print(dog);
+
+  noLoop();
+}
+
+class Dog {
+  constructor(age, barkSound) {
+    this.age = age;
+    this.barkSound = barkSound;
+  }
+
+  bark() {
+    print(this.barkSound);
+  }
+}
+```
+
+We can also set **default values** for our constructors:
+
+```javascript
+let dog;
+
+function setup() {
+  createCanvas(400, 400);
+  dog = new Dog();
+}
+
+function draw() {
+  background(220);
+  print("Age: " + dog.age);
+  dog.bark();
+  print(dog);
+
+  noLoop();
+}
+
+class Dog {
+  constructor(age = 2, barkSound = "yip!") {
+    this.age = age;
+    this.barkSound = barkSound;
+  }
+
+  bark() {
+    print(this.barkSound);
+  }
+}
+```
+
+
 ## Resources
 ### Coding Train videos on Classes and Objects
 1. [Intro to Object Oriented Programming with ES6](https://www.youtube.com/watch?v=xG2Vbnv0wvg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
