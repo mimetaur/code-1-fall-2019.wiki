@@ -132,6 +132,9 @@ class Dog {
 ```
 
 ## Examples
+
+### Week 9 Example 1: Drawing a bubble
+
 ```javascript
 // week 9 example 1
 // drawing a bubble
@@ -161,6 +164,100 @@ class Bubble {
     strokeWeight(2);
     fill(this.color);
     ellipse(this.x, this.y, this.r);
+  }
+}
+```
+
+### Week 9 Example 2: Drawing a bubble with arguments
+
+```javascript
+// week 9 example 2
+// drawing a bubble with arguments
+let bubble;
+
+function setup() {
+  createCanvas(400, 400);
+  bubble = new Bubble(width/2,height/2,150);
+}
+
+function draw() {
+  background(240);
+  bubble.draw();
+}
+
+class Bubble {
+  constructor(x, y, r) {
+    this.x = x;
+    this.y = y;
+    this.r = r; // radius
+    this.color = color("#ffcc00");
+    this.strokeColor = color("#222222");
+  }
+
+  draw() {
+    stroke(this.strokeColor);
+    strokeWeight(2);
+    fill(this.color);
+    ellipse(this.x, this.y, this.r);
+  }
+}
+```
+
+### Week 9 Example 3: Drawing a bubble with rollover
+
+```javascript
+// week 9 example 3
+// drawing a bubble with a rollover
+let bubble;
+
+function setup() {
+  createCanvas(400, 400);
+  bubble = new Bubble(width / 2, height / 2, 150);
+}
+
+function draw() {
+  background(240);
+  bubble.draw();
+
+  if (bubble.contains(mouseX,mouseY)) {
+    bubble.brighten();
+  } else {
+    bubble.darken();
+  }
+}
+
+class Bubble {
+  constructor(x, y, r) {
+    this.x = x;
+    this.y = y;
+    this.r = r; // radius
+    this.strokeColor = color("#222222");
+    this.darkColor = color("#ffcc00");
+    this.brightColor = color("#ffee22");
+    this.color = this.darkColor;
+  }
+
+  draw() {
+    stroke(this.strokeColor);
+    strokeWeight(2);
+    fill(this.color);
+    ellipse(this.x, this.y, this.r);
+  }
+
+  contains(otherX, otherY) {
+    if (dist(this.x, this.y, otherX, otherY) < this.r) {
+      return true;
+    } else {
+      return false
+    }
+  }
+
+  brighten() {
+    this.color = this.brightColor;
+  }
+
+  darken() {
+    this.color = this.darkColor;
   }
 }
 ```
