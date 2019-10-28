@@ -533,6 +533,101 @@ class Player {
 }
 ```
 
+### Week 9 example 8: class-based snake game starter
+```javascript
+// week 9 example 8
+// class-based version of snake
+
+let snake = {};
+
+function setup() {
+  createCanvas(600, 400);
+  snake = new Snake(width / 2, height / 2, 25, color("#05bb26"));
+}
+
+function draw() {
+  background(30);
+
+  snake.checkBounds();
+  snake.draw();
+  snake.addToTail();
+}
+
+function keyPressed() {
+  if (keyCode == LEFT_ARROW) {
+    snake.moveLeft();
+  } else if (keyCode == RIGHT_ARROW) {
+    snake.moveRight();
+  }
+
+  if (keyCode == UP_ARROW) {
+    snake.moveUp();
+  } else if (keyCode == DOWN_ARROW) {
+    snake.moveDown();
+  }
+}
+
+class Snake {
+  constructor(x, y, r, c) {
+    this.x = x;
+    this.y = y;
+    this.r = r;
+    this.c = c;
+    this.tail = [];
+    this.speed = 10;
+  }
+
+  moveUp() {
+    this.y -= this.speed;
+  }
+
+  moveDown() {
+    this.y += this.speed;
+  }
+
+  moveLeft() {
+    this.x -= this.speed;
+  }
+
+  moveRight() {
+    this.x += this.speed;
+  }
+
+  addToTail() {
+    let newTailPiece = {
+      x: this.x,
+      y: this.y
+    }
+    this.tail.push(newTailPiece);
+  }
+
+  checkBounds() {
+    if (this.y < 0) {
+      this.y = height;
+    }
+    if (this.y > height) {
+      this.y = 0;
+    }
+    if (this.x < 0) {
+      this.x = width;
+    }
+    if (this.x > width) {
+      this.x = 0
+    }
+  }
+
+  draw() {
+    noStroke();
+    fill(this.c);
+    rectMode(CENTER);
+    rect(this.x, this.y, this.r, this.r);
+    for (let i = 0; i < this.tail.length; i++) {
+      rect(this.tail[i].x, this.tail[i].y, this.r, this.r);
+    }
+  }
+}
+```
+
 ## Resources
 ### Coding Train videos on Classes and Objects
 1. [Intro to Object Oriented Programming with ES6](https://www.youtube.com/watch?v=xG2Vbnv0wvg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
@@ -545,3 +640,5 @@ class Player {
 * [Mouse interaction with objects](https://www.youtube.com/watch?v=TaN5At5RWH8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
 * [Removing objects from arrays](https://www.youtube.com/watch?v=tA_ZgruFF9k&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
 * [The for...of loop](https://www.youtube.com/watch?v=Y8sMnRQYr3c&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
+
+## Homework
