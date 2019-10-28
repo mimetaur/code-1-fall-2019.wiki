@@ -370,6 +370,85 @@ class Bubble {
 }
 ```
 
+### Week 9 example 6: poppable bubbles
+
+```javascript
+// week 9 example 6
+// class-based bubble maker
+// poppable bubbles
+
+let bubbles = [];
+
+let spawnCounter = 0;
+let spawnRate = 50;
+
+function setup() {
+  createCanvas(400, 400);
+}
+
+function draw() {
+  background(240);
+  for (let i = 0; i < bubbles.length; i++) {
+    bubbles[i].move();
+    bubbles[i].draw();
+  }
+  if (spawnCounter > spawnRate) {
+    spawnCounter = 0;
+    makeNewBubble();
+  }
+  spawnCounter++;
+}
+
+function makeNewBubble() {
+  let c = color(random(255), 0, 120);
+  let b = new Bubble(random(width), height + 50, random(25, 75), c, random(50, 150));
+  bubbles.push(b);
+}
+
+class Bubble {
+  constructor(x, y, r, fillColor, alpha) {
+    this.x = x;
+    this.y = y;
+    this.r = r; // radius
+
+    this.fillColor = fillColor;
+    this.fillColor.setAlpha(alpha);
+
+    this.strokeColor = color("#222222");
+    this.strokeColor.setAlpha(alpha);
+  }
+
+  move() {
+    this.y = this.y - 1;
+    this.x = this.x + random(-1, 1);
+  }
+
+  draw() {
+    stroke(this.strokeColor);
+    strokeWeight(2);
+    fill(this.fillColor);
+    ellipse(this.x, this.y, this.r);
+  }
+
+  contains(otherX, otherY) {
+    if (dist(this.x, this.y, otherX, otherY) < this.r) {
+      return true;
+    } else {
+      return false;
+    }
+  }
+
+}
+
+function mousePressed() {
+  for (let i = 0; i < bubbles.length; i++) {
+    if (bubbles[i].contains(mouseX,mouseY)) {
+        bubbles.splice(i,1); // remove bubble i from the array. (the second # is how many to remove)
+    }
+  }
+}
+```
+
 ## Resources
 ### Coding Train videos on Classes and Objects
 1. [Intro to Object Oriented Programming with ES6](https://www.youtube.com/watch?v=xG2Vbnv0wvg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
