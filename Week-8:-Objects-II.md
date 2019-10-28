@@ -1,1 +1,78 @@
-tbd
+## Topics
+* Classes and Objects in Javascript
+* What is "object-oriented programming?"
+* Adapting last week's sketches
+* Useful tools for the midterm
+
+## Review
+Classes are like "templates" or "blueprints" - a class doesn't really exist, it's a decription. An OBJECT (not an object literal like we looked at last week!) is an instance of a class, an actual thing.
+
+Object literals had **properties** but they couldn't **do** anything.
+
+Now we can write properly encapsulated code that contains both **data** and **behavior**.
+
+Here's how a dog in JavaScript would have looked last week, using an object literal:
+```javascript
+let dog = {
+  age: 11,
+  barkSound: "yip"
+};
+
+function setup() {
+  createCanvas(400, 400);
+}
+
+function draw() {
+  background(220);
+  print("Age: " + dog.age);
+  makeDogBark(dog)
+  print(dog);
+
+  noLoop();
+}
+
+function makeDogBark(dog) {
+  print(dog.barkSound);
+}
+```
+
+```javascript
+let dog;
+
+function setup() {
+  createCanvas(400, 400);
+  dog = new Dog();
+}
+
+function draw() {
+  background(220);
+  print("Age: " + dog.age);
+  dog.bark();
+  print(dog);
+
+  noLoop();
+}
+
+class Dog {
+  constructor() {
+    this.age = 11;
+  }
+
+  bark() {
+    print("yip!");
+  }
+}
+```
+
+## Resources
+### Coding Train videos on Classes and Objects
+1. [Intro to Object Oriented Programming with ES6](https://www.youtube.com/watch?v=xG2Vbnv0wvg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
+2. [Classes in JavaScript with ES6](https://www.youtube.com/watch?v=T-HGdc8L-7w&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
+3. [Constructor arguments in classes with ES6](https://www.youtube.com/watch?v=rHiSsgFRgx4&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
+4. [Adding additional JavaScript files in the p5.js editor](https://www.youtube.com/watch?v=5nf41qLeagU&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
+
+### Some other useful Coding Train videos (for your midterms)
+* [Arrays of Objects](https://www.youtube.com/watch?v=fBqaA7zRO58&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=1s)
+* [Mouse interaction with objects](https://www.youtube.com/watch?v=TaN5At5RWH8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
+* [Removing objects from arrays](https://www.youtube.com/watch?v=tA_ZgruFF9k&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
+* [The for...of loop](https://www.youtube.com/watch?v=Y8sMnRQYr3c&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
