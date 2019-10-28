@@ -36,6 +36,10 @@ function makeDogBark(dog) {
 }
 ```
 
+Now we can have a `Dog` class, and **everything** dog related is **inside** that class.
+
+We create an instance of the `Dog` class called `dog`, which has an `age` and a `barkSound`. We can also make it `bark()`.
+
 ```javascript
 let dog;
 
@@ -56,10 +60,11 @@ function draw() {
 class Dog {
   constructor() {
     this.age = 11;
+    this.barkSound = "yip!";
   }
 
   bark() {
-    print("yip!");
+    print(this.barkSound);
   }
 }
 ```
