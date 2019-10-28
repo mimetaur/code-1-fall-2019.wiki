@@ -449,6 +449,90 @@ function mousePressed() {
 }
 ```
 
+### Week 9 example 7: Pacman game character as class
+
+```javascript
+// week 9 example 7
+// a player class
+// for the start of a Pac Man game
+
+let player;
+
+function setup() {
+  createCanvas(600, 400);
+  player = new Player(width / 2, height / 2, 50, color("#942a24"));
+}
+
+function draw() {
+  background(0);
+
+  player.pacman();
+  player.draw();
+}
+
+function keyPressed() {
+  if (keyCode == LEFT_ARROW) {
+    player.moveLeft();
+  } else if (keyCode == RIGHT_ARROW) {
+    player.moveRight();
+  }
+
+  if (keyCode == UP_ARROW) {
+    player.moveUp();
+  } else if (keyCode == DOWN_ARROW) {
+    player.moveDown();
+  }
+}
+
+class Player {
+  constructor(x, y, r, c) {
+    this.x = x;
+    this.y = y;
+    this.r = r;
+    this.c = c;
+    this.speed = 10;
+  }
+
+  moveUp() {
+    this.y -= this.speed;
+  }
+
+  moveDown() {
+    this.y += this.speed;
+  }
+
+  moveLeft() {
+    this.x -= this.speed;
+  }
+
+  moveRight() {
+    this.x += this.speed;
+  }
+
+  pacman() {
+    if (this.y < 0) {
+      this.y = height;
+    }
+    if (this.y > height) {
+      this.y = 0;
+    }
+    if (this.x < 0) {
+      this.x = width;
+    }
+    if (this.x > width) {
+      this.x = 0
+    }
+  }
+
+  draw() {
+    stroke(180);
+    strokeWeight(1);
+    fill(this.c);
+    ellipse(this.x, this.y, this.r);
+  }
+}
+```
+
 ## Resources
 ### Coding Train videos on Classes and Objects
 1. [Intro to Object Oriented Programming with ES6](https://www.youtube.com/watch?v=xG2Vbnv0wvg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t=0s)
