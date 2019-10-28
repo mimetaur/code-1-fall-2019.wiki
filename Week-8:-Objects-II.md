@@ -133,7 +133,7 @@ class Dog {
 
 ## Examples
 
-### Week 9 Example 1: Drawing a bubble
+#### Week 9 Example 1: Drawing a bubble
 
 ```javascript
 // week 9 example 1
@@ -168,7 +168,7 @@ class Bubble {
 }
 ```
 
-### Week 9 Example 2: Drawing a bubble with arguments
+#### Week 9 Example 2: Drawing a bubble with arguments
 
 ```javascript
 // week 9 example 2
@@ -203,7 +203,7 @@ class Bubble {
 }
 ```
 
-### Week 9 Example 3: Drawing a bubble with rollover
+#### Week 9 Example 3: Drawing a bubble with rollover
 
 ```javascript
 // week 9 example 3
