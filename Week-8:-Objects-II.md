@@ -262,6 +262,46 @@ class Bubble {
 }
 ```
 
+### Week 9 Example 3.5: Bubble that moves
+```javascript
+let b;
+let c;
+function setup() {
+  createCanvas(400, 400);
+  b = new Bubble(100,100,80, random(0,5));
+  c = new Bubble(300,300,45, random(-5,0));
+}
+
+function draw() {
+  background(240);
+  b.display();
+  c.display();
+  b.move();
+  c.display();
+  c.move();
+}
+
+class Bubble {
+  constructor(x, y, theRadius, speed) {
+    this.x = x;
+    this.y = y;
+    this.radius = theRadius;
+    this.speed = speed;
+    this.color = color(200, 100, 0);
+  }
+  
+  move() {
+    this.y = this.y + this.speed;
+  }
+  
+  display() {
+    noStroke();
+    fill(this.color);
+    ellipse(this.x,this.y,this.radius);
+  }
+}
+```
+
 ### Week 9 Example 4: Drawing an array of bubbles
 
 ```javascript
