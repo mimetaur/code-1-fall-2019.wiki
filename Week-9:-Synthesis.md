@@ -5,7 +5,7 @@
 ## In-Class Examples
 
 ### Pacman and Food example
-``javascript
+```javascript
 // week 9 example 1
 // a player class
 // for the start of a Pac Man game
