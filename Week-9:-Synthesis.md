@@ -2,6 +2,141 @@
 * Inter-object communication aka how objects do stuff to each other
 * Midterm game cookbook ideas
 
+## In-Class Examples
+
+### Pacman and Food example
+``javascript
+// week 9 example 1
+// a player class
+// for the start of a Pac Man game
+
+let player1;
+let unicorn;
+let pellet;
+
+function setup() {
+  createCanvas(600, 400);
+  player = new Player(width / 2, height / 2, 50, color("#942a24"));
+  unicorn = new Food(150, 125);
+  pellet = new Food(325, 75);
+}
+
+function draw() {
+  background(0);
+
+  player.pacman();
+  if (player.contains(unicorn)) {
+    player.eat(unicorn);
+  }
+  if (player.contains(pellet)) {
+    player.eat(pellet);
+  }
+  player.draw();
+  unicorn.draw();
+  pellet.draw();
+  
+  fill(255);
+  textSize(36);
+  text(player.score, 30,height-40);
+}
+
+function keyPressed() {
+  if (keyCode == LEFT_ARROW) {
+    player.moveLeft();
+  } else if (keyCode == RIGHT_ARROW) {
+    player.moveRight();
+  }
+
+  if (keyCode == UP_ARROW) {
+    player.moveUp();
+  } else if (keyCode == DOWN_ARROW) {
+    player.moveDown();
+  }
+}
+
+class Player {
+  constructor(x, y, r, c) {
+    this.x = x;
+    this.y = y;
+    this.r = r;
+    this.c = c;
+    this.speed = 10;
+    this.score = 0;
+  }
+
+  moveUp() {
+    this.y -= this.speed;
+  }
+
+  moveDown() {
+    this.y += this.speed;
+  }
+
+  moveLeft() {
+    this.x -= this.speed;
+  }
+
+  moveRight() {
+    this.x += this.speed;
+  }
+
+  pacman() {
+    if (this.y < 0) {
+      this.y = height;
+    }
+    if (this.y > height) {
+      this.y = 0;
+    }
+    if (this.x < 0) {
+      this.x = width;
+    }
+    if (this.x > width) {
+      this.x = 0
+    }
+  }
+
+  contains(aFood) {
+    if (dist(this.x, this.y, aFood.x, aFood.y) < this.r/2) {
+      return true;
+    } else {
+      return false;
+    }
+  }
+
+  eat(aFood) {
+    aFood.eaten = true;
+    aFood.x = -1000;
+    aFood.y = -1000;
+    this.score = this.score + 1;
+  }
+
+  draw() {
+    stroke(180);
+    strokeWeight(1);
+    fill(this.c);
+    ellipse(this.x, this.y, this.r);
+  }
+}
+
+class Food {
+  constructor(x, y) {
+    this.x = x;
+    this.y = y;
+    this.size = random(10, 15);
+    this.eaten = false;
+  }
+
+  draw() {
+    if (this.eaten == false) {
+      rectMode(CENTER);
+      noStroke();
+      fill(255);
+      rect(this.x, this.y, this.size, this.size, 2);
+    }
+  }
+}
+```
+
 ## Cookbook
 
 ### Example 1: Collisions
