@@ -204,3 +204,133 @@ function draw() {
   text(score, 250, 35);
 }
 ```
+
+### How do you handle collisions with a block and a ball in a paddle game?
+
+```javascript
+let paddle;
+let ball;
+let myBlock;
+
+function setup() {
+  createCanvas(600, 400);
+
+  paddle = new Paddle(width / 2, height * 0.9, 100, 25, color("#05bb26"));
+
+  ball = new Ball(width / 2 + 25, height * 0.1, color("#c87800"), 0.75, 2.25);
+
+  myBlock = new Block(width / 2 + 100, height - 100, 200, 50, color(200, 100, 100));
+}
+
+function draw() {
+  background(0);
+  paddle.move();
+  paddle.draw();
+  paddle.catch(ball);
+
+  ball.move();
+  ball.draw();
+
+  if (myBlock.collide(ball)) {
+    myBlock.disappear();
+    ball.bounce();
+  }
+  myBlock.draw();
+}
+
+
+class Paddle {
+  constructor(x, y, w, h, c) {
+    this.x = x;
+    this.y = y;
+    this.w = w;
+    this.h = h;
+    this.c = c;
+  }
+
+  move() {
+    let leftEdge = 0
+    let rightEdge = width - paddle.w;
+    this.x = constrain(mouseX, leftEdge, rightEdge);
+  }
+
+  draw() {
+    noStroke();
+    fill(this.c);
+    rect(this.x, this.y, this.w, this.h);
+  }
+
+  catch (aball) {
+    if (aball.x > paddle.x && aball.x < paddle.x + paddle.w && aball.y > paddle.y && aball.y < paddle.y + paddle.h) {
+      aball.caught();
+      paddle.w = paddle.w + 10;
+    }
+  }
+}
+
+class Block {
+  constructor(x, y, w, h, c) {
+    this.x = x;
+    this.y = y;
+    this.w = w;
+    this.h = h;
+    this.c = c;
+    this.active = true;
+  }
+
+  draw() {
+    if (this.active) {
+      noStroke();
+      fill(this.c);
+      rect(this.x, this.y, this.w, this.h);
+    }
+  }
+
+  disappear() {
+    this.active = false;
+  }
+
+  collide(aBall) {
+    if (aBall.x > this.x && aBall.x < this.x + this.w && aBall.y > this.y && aBall.y < this.y + this.h) {
+      return true;
+    } else {
+      return false;
+    }
+  }
+}
+
+class Ball {
+  constructor(x, y, c, xSpeed = 1, ySpeed = 1) {
+    this.x = x;
+    this.y = y;
+    this.c = c;
+    this.xSpeed = xSpeed;
+    this.ySpeed = ySpeed;
+    this.r = 10;
+    this.active = true;
+  }
+  
+  bounce() {
+    this.xSpeed = this.xSpeed * -1;
+    this.ySpeed = this.ySpeed * -1;
+  }
+
+  move() {
+    this.x = this.x + this.xSpeed;
+    this.y = this.y + this.ySpeed;
+  }
+
+  draw() {
+    if (this.active) {
+      noStroke();
+      fill(this.c);
+      ellipse(this.x, this.y, this.r);
+    }
+
+  }
+
+  caught() {
+    this.active = false;
+  }
+}
+````
