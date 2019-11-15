@@ -205,7 +205,7 @@ function draw() {
 }
 ```
 
-### How do you handle collisions with a block and a ball in a paddle game?
+### Question 3: How do you handle collisions with a block and a ball in a paddle game?
 
 ```javascript
 let paddle;
