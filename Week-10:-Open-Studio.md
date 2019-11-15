@@ -177,3 +177,30 @@ class Food {
   }
 }
 ```
+
+### Question 2: How do you selectively clear the screen?
+
+```javascript
+let x = 100;
+let y = 50;
+let score = 1;
+
+function setup() {
+  createCanvas(400, 400);
+  background(220);
+}
+
+function draw() {
+  fill(80);
+  ellipse(x, y, 50, 50);
+  x = x + 1;
+  y = y + 1;
+  score = score + floor(random(5));
+  fill(220);
+  noStroke();
+  rect(250, 15, 200, 50);
+  fill(140);
+  textSize(32);
+  text(score, 250, 35);
+}
+```
