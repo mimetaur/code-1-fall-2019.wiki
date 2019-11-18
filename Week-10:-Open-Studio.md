@@ -448,3 +448,80 @@ class Player {
   }
 }
 ```
+
+### Question 6: How do you spawn new items over time?
+
+```javascript
+let balls = []; // array of bouncing balls
+
+let spawnRate = 100; // this is how many frames go by between spawning balls
+let spawnCounter = 0;
+
+function setup() {
+  createCanvas(400, 400);
+  frameRate(30);
+}
+
+function draw() {
+  background(220);
+
+  if (spawnCounter > spawnRate) {
+    spawnBall();
+    spawnCounter = 0; // reset back to zero
+  }
+
+  for (let i = 0; i < balls.length; i++) {
+    balls[i].move();
+    balls[i].draw();
+    let isOffscreen = balls[i].isOffscreen();
+    if (isOffscreen) {
+      // we delete it from the array: 
+      // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
+      print("Deleting ball number: " + i);
+      balls.splice(i, 1);
+    }
+  }
+
+  spawnCounter++;
+}
+
+function spawnBall() {
+  // first we make a new ball
+  let b = new Ball(random(width * 0.4, width * 0.6), random(height * 0.4, height * 0.6), random(25, 50), color(200, 100, 0));
+
+  // then we add it on to the end of the balls array
+  // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push
+  balls.push(b);
+}
+
+class Ball {
+  constructor(x, y, r, c) {
+    this.x = x;
+    this.y = y;
+    this.r = r; // radius
+    this.c = c; // color'
+    this.xSpeed = random(-1, 1) * 3;
+    this.ySpeed = random(-1, 1) * 3;
+  }
+
+  draw() {
+    noStroke();
+    fill(this.c);
+    ellipse(this.x, this.y, this.r);
+  }
+
+  move() {
+    this.x = this.x + this.xSpeed;
+    this.y = this.y + this.ySpeed;
+  }
+
+  isOffscreen() {
+    let padding = 250;
+    if (this.x < -padding || this.x > width + padding || this.y < -padding || this.y > height + padding) {
+      return true;
+    } else {
+      return false;
+    }
+  }
+}
+```
