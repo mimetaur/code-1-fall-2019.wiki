@@ -401,65 +401,14 @@ class Terrain {
 Watch [this video by Dan Shiffman](https://www.youtube.com/watch?v=Ouza_4SsbLc).
 
 ```javascript
-let player;
-
-function setup() {
-  createCanvas(600, 400);
-  player = new Player(100, height - 100, 25, 40, 150); // this last number is how far the player appears from the left edge of the screen
-}
-
-function draw() {
-  background(20);
-  translate(-player.x + player.xOffset,0);
-  
-  player.draw();
-  player.move();
-  
-  // draw obstacles
-  noStroke();
-  fill(150,0,150);
-  rect(width-100,100,50,50);
-  rect(width-200,200,25,25);
-}
-
-class Player {
-  constructor(x, y, w, h, xOffset) {
-    this.x = x;
-    this.xOffset = xOffset;
-    this.y = y;
-    this.jumpY = this.y - 20;
-    this.w = w;
-    this.h = h;
-    this.color = color(200, 100, 0);
-  }
-  
-  move() {
-    // unless you want this game
-    // to autoscroll like canabalt
-    // you would want there to be some control here / left + right arrows
-    this.x = this.x + 1;
-  }
-
-  
-  draw() {
-    noStroke();
-    fill(this.color);
-    rect(this.x, this.y, this.w, this.h);
-  }
-}
-```
-
-### Question 6: How do you spawn new items over time?
-
-```javascript
 let balls = []; // array of bouncing balls
 
-let spawnRate = 100; // this is how many frames go by between spawning balls
+let spawnRate = 120; // this is how many frames go by between spawning balls
 let spawnCounter = 0;
 
 function setup() {
   createCanvas(400, 400);
-  frameRate(30);
+  frameRate(60);
 }
 
 function draw() {
@@ -477,7 +426,6 @@ function draw() {
     if (isOffscreen) {
       // we delete it from the array: 
       // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
-      print("Deleting ball number: " + i);
       balls.splice(i, 1);
     }
   }
@@ -500,8 +448,10 @@ class Ball {
     this.y = y;
     this.r = r; // radius
     this.c = c; // color'
-    this.xSpeed = random(-1, 1) * 3;
-    this.ySpeed = random(-1, 1) * 3;
+    this.xSpeed = random(-1, 1);
+    this.ySpeed = random(-1, 1);
+    this.xAcceleration = random(-0.2,0.2);
+    this.yAcceleration = random(-0.2,0.2);
   }
 
   draw() {
@@ -511,6 +461,8 @@ class Ball {
   }
 
   move() {
+    this.xSpeed = this.xSpeed + this.xAcceleration;
+    this.ySpeed = this.ySpeed + this.yAcceleration;
     this.x = this.x + this.xSpeed;
     this.y = this.y + this.ySpeed;
   }
