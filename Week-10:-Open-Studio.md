@@ -61,7 +61,7 @@ function drawGame() {
   fill(255);
   textSize(36);
   text(player.score, 30, height - 40);
-  
+
   if (player.score >= 2) {
     stage = 2;
   }
@@ -309,7 +309,7 @@ class Ball {
     this.r = 10;
     this.active = true;
   }
-  
+
   bounce() {
     this.xSpeed = this.xSpeed * -1;
     this.ySpeed = this.ySpeed * -1;
@@ -349,11 +349,11 @@ function setup() {
 
 function draw() {
   background(20);
-  
+
   if(lava.checkInside(mouseX,mouseY)) {
     print("You lose");
   }
-  
+
   if(goal.checkInside(mouseX,mouseY)) {
     print("You win");
   }
@@ -367,12 +367,12 @@ class Terrain {
     this.y = y; // y
     this.w = w; // width
     this.h = h; // height
-    
+
     // property is what property the terrain has
     // 0 means lava (you die)
     // 1 means goal (you win)
     // 2 means a simple block (nothing happens)
-    this.property = property; 
+    this.property = property;
     if (this.property == 0) {
       this.color = "#e30000"; // lava color
     } else if (this.property == 1) {
@@ -381,13 +381,13 @@ class Terrain {
       this.color = "#7fbfe8"; // block color
     }
   }
-  
+
   draw() {
     noStroke();
     fill(this.color);
     rect(this.x, this.y, this.w, this.h);
   }
-  
+
   checkInside(otherX, otherY) {
     if (otherX > this.x && otherX < this.x + this.w && otherY > this.y && otherY < this.y + this.h) {
       return true;
@@ -400,6 +400,55 @@ class Terrain {
 
 Watch [this video by Dan Shiffman](https://www.youtube.com/watch?v=Ouza_4SsbLc).
 
+```javascript
+let player;
+
+function setup() {
+  createCanvas(600, 400);
+  player = new Player(100, height - 100, 25, 40, 150); // this last number is how far the player appears from the left edge of the screen
+}
+
+function draw() {
+  background(20);
+  translate(-player.x + player.xOffset,0);
+
+  player.draw();
+  player.move();
+
+  // draw obstacles
+  noStroke();
+  fill(150,0,150);
+  rect(width-100,100,50,50);
+  rect(width-200,200,25,25);
+}
+
+class Player {
+  constructor(x, y, w, h, xOffset) {
+    this.x = x;
+    this.xOffset = xOffset;
+    this.y = y;
+    this.w = w;
+    this.h = h;
+    this.color = color(200, 100, 0);
+  }
+
+  move() {
+    // unless you want this game
+    // to autoscroll like canabalt
+    // you would want there to be some control here / left + right arrows
+    this.x = this.x + 1;
+  }
+
+
+  draw() {
+    noStroke();
+    fill(this.color);
+    rect(this.x, this.y, this.w, this.h);
+  }
+}
+ ```
+
+### Question 6: How do you spawn new items over time?
 ```javascript
 let balls = []; // array of bouncing balls
 
@@ -424,7 +473,7 @@ function draw() {
     balls[i].draw();
     let isOffscreen = balls[i].isOffscreen();
     if (isOffscreen) {
-      // we delete it from the array: 
+      // we delete it from the array:
       // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice
       balls.splice(i, 1);
     }
