@@ -395,3 +395,56 @@ class Terrain {
   }
 }
 ```
+
+### Question 5: How do you make a scroller where the background moves but the player doesn't?
+
+Watch [this video by Dan Shiffman](https://www.youtube.com/watch?v=Ouza_4SsbLc).
+
+```javascript
+let player;
+
+function setup() {
+  createCanvas(600, 400);
+  player = new Player(100, height - 100, 25, 40, 150); // this last number is how far the player appears from the left edge of the screen
+}
+
+function draw() {
+  background(20);
+  translate(-player.x + player.xOffset,0);
+  
+  player.draw();
+  player.move();
+  
+  // draw obstacles
+  noStroke();
+  fill(150,0,150);
+  rect(width-100,100,50,50);
+  rect(width-200,200,25,25);
+}
+
+class Player {
+  constructor(x, y, w, h, xOffset) {
+    this.x = x;
+    this.xOffset = xOffset;
+    this.y = y;
+    this.jumpY = this.y - 20;
+    this.w = w;
+    this.h = h;
+    this.color = color(200, 100, 0);
+  }
+  
+  move() {
+    // unless you want this game
+    // to autoscroll like canabalt
+    // you would want there to be some control here / left + right arrows
+    this.x = this.x + 1;
+  }
+
+  
+  draw() {
+    noStroke();
+    fill(this.color);
+    rect(this.x, this.y, this.w, this.h);
+  }
+}
+```
