@@ -1,7 +1,7 @@
 ## Midterms!
 
 ### Two important notes
-1. If you don't have your midterm submitted to me by 11:59pm tonight... it will reflect poorly on your grade.
+1. If you don't have your midterm submitted to me by 11:59pm tonight (11/22)... it will reflect poorly on your grade.
 2. If you aren't here today, or don't have something to show... it will reflect poorly on your grade.
 
 ### How we're running today
