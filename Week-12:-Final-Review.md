@@ -99,6 +99,22 @@ class Row {
 }
 ```
 
+## Assignments and grades
+I was intending to have all of your midterms graded by today. Apologies for being late on this. That said I've seen your midterms and you did solid work, so don't worry!
+
+That said, *some of you* have not finished up all your assignments.
+
+**GET ALL OF YOUR ASSIGNMENTS IN BEFORE MONDAY, DECEMBER 16TH!**
+
+If you don't have an assignment in by midnight on Sunday the 15th, it will be graded as a zero.
+
+If you don't have your final on Friday for class, your grade will take a big hit. If it isn't submitted by midnight on Sunday the 15th, your final will be a zero. **YOU DO NOT WANT THIS TO HAPPEN**
+
+If you have gotten a bad grade on a past assignment, and want to rework it, feel free to resubmit it before Sunday the 15th at midnight. **Be sure and email me** so I know it has been updated!
+
+
+
+
 ## Open Review
 
 ### Example topics
