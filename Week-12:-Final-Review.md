@@ -3,12 +3,11 @@ We are **not** having a test. Everyone hates tests. Instead, I'm assigning a sma
 
 ### Requirements
 1. Choose from one of the below elements of Form we learned about in our text, *Form + Code* to inspire a sketch:
-
-* [Repeat](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%203.pdf)
-* [Transform](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%204.pdf)
-* [Parameterize](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%205.pdf)
-* [Visualize](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%206.pdf)
-* [Simulate](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%207.pdf)
+    * [Repeat](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%203.pdf)
+    * [Transform](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%204.pdf)
+    * [Parameterize](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%205.pdf)
+    * [Visualize](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%206.pdf)
+    * [Simulate](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%207.pdf)
 
 At the top of your sketch, include comments with your name, the element of Form that is inspiring your sketch (i.e. Repeat, Simulate), and one sentence explaining your sketch idea and how it relates to that aspect of Form.
 
@@ -16,12 +15,12 @@ At the top of your sketch, include comments with your name, the element of Form 
 
 
 3. Use at least **three** of the following elements of code theory we learned about this semester in your final:
-* Functions
-* Conditionals
-* Arrays
-* For loops
-* Object literals
-* Classes
+    * Functions
+    * Conditionals
+    * Arrays
+    * For loops
+    * Object literals
+    * Classes
 
 4. I'm **not** grading on your ideas. I love seeing your ideas, but this is about confirming you have a grasp of the fundamentals.
 
