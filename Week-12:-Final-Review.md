@@ -9,12 +9,12 @@ We are **not** having a test. Everyone hates tests. Instead, I'm assigning a sma
     * [Visualize](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%206.pdf)
     * [Simulate](https://github.com/mimetaur/code-1-fall-2019/raw/master/readings/FORM%2BCODE%207.pdf)
 
-At the top of your sketch, include comments with your name, the element of Form that is inspiring your sketch (i.e. Repeat, Simulate), and one sentence explaining your sketch idea and how it relates to that aspect of Form.
+2. At the top of your sketch, include comments with your name, the element of Form that is inspiring your sketch (i.e. Repeat, Simulate), and one sentence explaining your sketch idea and how it relates to that aspect of Form.
 
-2. The form of your sketch is anything you want - it is an open ended exercise in creative coding. It can be an image, an animation, or interactive. I encourage you to keep the scope VERY SMALL because you only have a week!
+3. The form of your sketch is anything you want - it is an open ended exercise in creative coding. It can be an image, an animation, or interactive. I encourage you to keep the scope VERY SMALL because you only have a week!
 
 
-3. Use at least **three** of the following elements of code theory we learned about this semester in your final:
+4. Use at least **three** of the following elements of code theory we learned about this semester in your final:
     * Functions
     * Conditionals
     * Arrays
@@ -22,13 +22,20 @@ At the top of your sketch, include comments with your name, the element of Form 
     * Object literals
     * Classes
 
-4. I'm **not** grading on your ideas. I love seeing your ideas, but this is about confirming you have a grasp of the fundamentals.
+5. I'm **not** grading on your ideas. I love seeing your ideas, but this is about confirming you have a grasp of the fundamentals.
 
-5. I'm also **not** looking for crazy technical innovation here. If you have the time, feel free to try new stuff, but it is fine to stick to the basics.
+6. I'm also **not** looking for crazy technical innovation here. If you have the time, feel free to try new stuff, but it is fine to stick to the basics.
 
-6. This is **due before class** on Friday the 13th. You will be showing it in class. Be prepared to answer questions.
+7. This is **due before class** on Friday the 13th. You will be showing it in class. Be prepared to answer questions.
 
 ### Example
+
+This example uses:
+* classes
+* conditionals
+* arrays
+* functions (class methods in this case - those count!)
+* for loops
 
 ```javascript
 // Nathan Koch
