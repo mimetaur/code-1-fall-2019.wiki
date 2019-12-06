@@ -1,5 +1,9 @@
 ## Final
-We are **not** having a test. Everyone hates tests. Instead, I'm assigning a small final project (due at 3pm before class on December 13th)
+We are **not** having a test. Everyone hates tests.
+
+Instead, I'm assigning a small final sketch (due at 3pm before class on December 13th).
+
+This sketch is very open-ended creatively, and has only a few technical requirements. I'll be going through the requirements in class, but be sure and read through them on your own as well.
 
 ### Requirements
 1. Choose from one of the below elements of Form we learned about in our text, *Form + Code* to inspire a sketch:
