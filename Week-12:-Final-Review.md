@@ -38,14 +38,63 @@ At the top of your sketch, include comments with your name, the element of Form 
 // effect inspired by 20th century "op art" and the
 // artwork from the 1996 album "Pulse Demon" by the
 // extreme noise artist Merzbow.
+
 let rows = [];
+let numRows;
+let rowWidth = 5;
 
 function setup() {
-    // do stuff
+  createCanvas(400, 400);
+  background(0);
+  numRows = floor(width / rowWidth);
+
+  for (let i = 0; i < numRows; i++) {
+    let isWhite = false;
+    if (i % 2 == 0) { // if the row is even
+      isWhite = true;
+    }
+    let r = new Row(i * rowWidth, rowWidth, isWhite);
+    rows.push(r);
+  }
+  frameRate(60);
 }
 
 function draw() {
-    // do stuff
+  for (let i = 0; i < rows.length; i++) {
+    rows[i].toggle();
+    rows[i].draw();
+  }
 }
 
+class Row {
+  constructor(x, w, isWhite) {
+    this.x = x;
+    this.w = w;
+    this.isWhite = isWhite;
+  }
+
+  toggle() {
+    this.isWhite = !this.isWhite;
+  }
+
+  draw() {
+    noStroke();
+    if (this.isWhite) {
+      fill(255);
+    } else {
+      fill(0);
+    }
+    rect(this.x, 0, this.w, height);
+  }
+}
 ```
+
+## Open Review
+
+### Example topics
+* Classes
+* Object literals
+* Arrays
+* For loops
+* Functions
+* Variables and scope
