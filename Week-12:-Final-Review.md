@@ -41,9 +41,9 @@ This example uses:
 // Nathan Koch
 // Repeat
 // My sketch uses repetition and contrast to achieve an
-// effect inspired by 20th century "op art" and the
-// artwork from the 1996 album "Pulse Demon" by the
-// extreme noise artist Merzbow.
+// effect inspired by the artwork from the 1996 album
+// "Pulse Demon" by the extreme noise artist Merzbow.
+// I wanted to make viewers uncomfortable.
 
 let rows = [];
 let numRows;
